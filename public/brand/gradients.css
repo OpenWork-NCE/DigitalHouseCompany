@@ -1,0 +1,8 @@
+:root {
+  --dhc-gradient-principal: linear-gradient(135deg, #121212 0%, #341B78 40%, #6C3BFF 72%, #B39CFF 100%);
+  --dhc-gradient-secondaire: linear-gradient(90deg, #F7F7F5 0%, #ECE7FF 48%, #CABAFF 100%);
+  --dhc-gradient-accent: linear-gradient(45deg, #6C3BFF 0%, #AA8FFF 62%, #F7F7F5 100%);
+  --dhc-gradient-dark: linear-gradient(120deg, #121212 0%, #1D152F 55%, #352064 100%);
+  --dhc-gradient-hero: linear-gradient(135deg, #121212 0%, #231540 40%, #6C3BFF 83%, #A58BFF 100%);
+  --dhc-gradient-glow: radial-gradient(circle at 50% 50%, rgba(108,59,255,0.65) 0%, rgba(108,59,255,0.28) 40%, rgba(108,59,255,0) 100%);
+}

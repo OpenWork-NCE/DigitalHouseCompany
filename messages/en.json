@@ -1,0 +1,377 @@
+{
+  "Metadata": {
+    "title": "Digital House Company | AI transformation firm",
+    "description": "Independent AI transformation firm in Europe and Africa. From strategy to production, we build AI systems that are useful, governed and used by your teams.",
+    "ogTitle": "AI transformation, from strategy to production"
+  },
+  "Nav": {
+    "expertise": "Expertise",
+    "products": "Products",
+    "industries": "Industries",
+    "work": "Work",
+    "academy": "Academy",
+    "company": "Company",
+    "about": "About",
+    "sovereignty": "Sovereignty",
+    "insights": "Insights",
+    "contact": "Contact",
+    "expertiseFeatured": {
+      "title": "Sovereignty & trust",
+      "body": "Performance without hidden dependencies.",
+      "link": "Explore our approach"
+    },
+    "productsFeatured": {
+      "body": "From field needs to proprietary products.",
+      "link": "All products"
+    },
+    "industriesFeatured": {
+      "body": "Eight environments, one standard: systems that get used.",
+      "link": "All industries"
+    },
+    "aboutDescription": "Who we are, how we work, where we operate.",
+    "sovereigntyDescription": "Our approach to data, cloud and AI independence.",
+    "insightsDescription": "Analysis, guides and news from the field.",
+    "contactDescription": "Tell us about your project.",
+    "companyFeatured": {
+      "title": "Independent. Rooted in Europe and Africa."
+    }
+  },
+  "Header": {
+    "bookCall": "Book a call",
+    "menu": "Menu",
+    "close": "Close",
+    "darkMode": "Switch to dark mode",
+    "lightMode": "Switch to light mode",
+    "language": "Language",
+    "skip": "Skip to content",
+    "view": "View"
+  },
+  "LocaleSwitcher": {
+    "en": "EN",
+    "fr": "FR"
+  },
+  "Footer": {
+    "cta": "Let’s turn your AI ambition into systems your teams actually use.",
+    "writeToUs": "Or write to us",
+    "columns": {
+      "expertise": "Expertise",
+      "products": "Products",
+      "company": "Company",
+      "contact": "Contact"
+    },
+    "localTime": "Local time",
+    "legal": "© {year} Digital House Company. All rights reserved. VAT BE 0788.226.057",
+    "legalNotice": "Legal notice",
+    "privacy": "Privacy policy"
+  },
+  "NotFound": {
+    "title": "This page went off the map.",
+    "body": "The link may be outdated, or the page has moved. Let’s get you back on track.",
+    "cta": "Back to home"
+  },
+  "Error": {
+    "title": "Something went wrong on our side.",
+    "body": "Please try again in a moment.",
+    "retry": "Try again"
+  },
+  "Contact": {
+    "eyebrow": "Contact",
+    "title": "Let’s talk about your project.",
+    "lead": "Book a call directly in our calendar, or send us a message. We read every request and reply personally.",
+    "tabs": {
+      "label": "How would you like to get in touch?",
+      "book": "Book a call",
+      "message": "Send a message"
+    },
+    "calendar": {
+      "intro": "Choose a time that suits you.",
+      "show": "Show the calendar",
+      "cookies": "The calendar is provided by Brevo. Showing it turns on “External content” in your cookie settings: Brevo may then set its own cookies.",
+      "unavailable": "Online booking is temporarily unavailable. Send us a message and we’ll suggest a time.",
+      "openForm": "Send a message",
+      "frameTitle": "Book a call: Brevo calendar"
+    },
+    "details": {
+      "title": "Contact details",
+      "email": "Email",
+      "phone": "Phone",
+      "offices": "Offices",
+      "follow": "Follow us"
+    },
+    "fields": {
+      "name": "Full name",
+      "email": "Work email",
+      "company": "Company",
+      "phone": "Phone (optional)",
+      "topic": "What can we help with?",
+      "product": "Product",
+      "message": "Your message",
+      "messageHelp": "Tell us about your context, your goals and your timeline.",
+      "consentBefore": "I agree that Digital House Company may use this information to respond to my request, as described in the ",
+      "consentLink": "privacy policy",
+      "consentAfter": ".",
+      "honeypot": "Leave this field empty",
+      "counter": "{count} / 3,000"
+    },
+    "topics": {
+      "advise": "Strategy & advisory",
+      "build": "Build & integration",
+      "operate": "Managed services",
+      "train": "Training",
+      "product-demo": "Product demo",
+      "other": "Something else"
+    },
+    "submit": "Send message",
+    "sending": "Sending",
+    "errors": {
+      "name": "Please enter your name.",
+      "email": "Please enter a valid email address.",
+      "company": "Please enter your company.",
+      "topic": "Please choose a topic.",
+      "product": "Please choose a product.",
+      "messageShort": "Please tell us a little more (20 characters minimum).",
+      "messageLong": "Your message is too long (3,000 characters maximum).",
+      "consent": "Please accept to continue.",
+      "turnstile": "Please complete the security check."
+    },
+    "success": {
+      "title": "Message sent.",
+      "text": "Thank you. We’ll get back to you personally, and a confirmation is on its way to your inbox."
+    },
+    "failure": "Your message couldn’t be sent. Please try again, or write to us at hello@dhcompany.pro.",
+    "email": {
+      "subject": "We’ve received your message",
+      "hello": "Hello {name},",
+      "thanks": "Thank you for contacting Digital House Company. We’ve received your message and will reply personally.",
+      "copyIntro": "Here is a copy of your message:",
+      "signature": "The Digital House Company team",
+      "internalSubject": "New request: {topic}, {name} ({company})"
+    }
+  },
+  "Method": {
+    "checklist": [
+      "Business priorities",
+      "Data available",
+      "Constraints & risks",
+      "Quick wins identified"
+    ],
+    "prototype": {
+      "generating": "Generating prototype",
+      "items": ["Data connected", "Security review", "Ready for pilot"]
+    },
+    "curve": {
+      "title": "Weekly active users",
+      "pilot": "Pilot",
+      "rollout": "Rollout",
+      "dailyUse": "Daily use"
+    },
+    "runbook": {
+      "items": [
+        "Monitoring",
+        "Backups verified",
+        "Model evaluation",
+        "Skills transferred"
+      ],
+      "running": "Running",
+      "ok": "OK"
+    }
+  },
+  "Expertise": {
+    "practices": "Practices",
+    "formats": "Engagement formats",
+    "related": "Related products",
+    "nextPractice": "Next practice",
+    "explore": "Explore"
+  },
+  "Products": {
+    "problem": "The problem",
+    "solution": "Our solution",
+    "features": "Features",
+    "useCases": "Use cases",
+    "audience": "Who it’s for",
+    "faq": "Frequently asked questions",
+    "requestDemo": "Request a demo",
+    "talkToExpert": "Talk to an expert",
+    "nextProduct": "Next product",
+    "saas": "SaaS products",
+    "hubs": "Open hubs",
+    "newTab": "Opens in a new tab"
+  },
+  "Industries": {
+    "useCases": "Use cases",
+    "tools": "Tools we work with",
+    "compliance": "Compliance in scope",
+    "practices": "Practices involved",
+    "nextIndustry": "Next industry"
+  },
+  "Stage": {
+    "formia": {
+      "objectiveLabel": "Learning objective",
+      "objective": "Train sales teams to use AI assistants",
+      "modules": [
+        {
+          "name": "Module 1: Foundations",
+          "duration": "2 h"
+        },
+        {
+          "name": "Module 2: Hands-on cases",
+          "duration": "3 h"
+        },
+        {
+          "name": "Module 3: Deployment",
+          "duration": "2 h"
+        }
+      ],
+      "assessment": "Assessment",
+      "ready": "Ready to review",
+      "audienceLabel": "Tailored to",
+      "audience": ["Sales teams", "Retail", "Beginner", "7 h"],
+      "complianceLabel": "Certification structure",
+      "checks": [
+        "Learning objectives",
+        "Sequences and durations",
+        "Assessment methods",
+        "Trainer approval"
+      ],
+      "manual": "Manual design",
+      "withFormia": "With FormIA",
+      "manualValue": "20 h",
+      "formiaValue": "4 h",
+      "saved": "−80%"
+    },
+    "jurisis": {
+      "brand": "Jurisis",
+      "confidential": "Confidential",
+      "greeting": "My name is Jurisis, how can I help you?",
+      "query": "Summarise the landlord’s obligations in this lease",
+      "file": "lease-agreement.pdf",
+      "analysing": "Analysing the document",
+      "analysed": "12 pages analysed",
+      "intro": "Under this lease, the landlord must:",
+      "answer": [
+        "Deliver the home in good repair",
+        "Carry out major repairs",
+        "Guarantee peaceful enjoyment"
+      ],
+      "sources": "Sources",
+      "items": [
+        "Civil Code, art. 1719",
+        "Civil Code, art. 1720",
+        "Lease, clause 7"
+      ],
+      "placeholder": "Write your message…",
+      "send": "Send"
+    },
+    "indibot": {
+      "online": "Online",
+      "visitor": "Hi, I’d like a quote for a new website.",
+      "question": "Happy to help. What kind of project?",
+      "choices": ["Showcase site", "E-commerce", "Redesign"],
+      "reply": "Noted. I’m passing your request to the team.",
+      "lead": "Lead card",
+      "fields": [
+        {
+          "label": "Need",
+          "value": "New website"
+        },
+        {
+          "label": "Type",
+          "value": "E-commerce"
+        }
+      ],
+      "pending": "Qualifying",
+      "qualified": "Lead qualified",
+      "handover": "Sent to the sales team",
+      "channels": "Also on",
+      "channelList": ["Website", "WhatsApp", "Events"]
+    }
+  },
+  "Work": {
+    "viewCase": "View case",
+    "all": "All",
+    "client": "Client",
+    "industry": "Industry",
+    "location": "Location",
+    "scope": "Scope",
+    "challenge": "The challenge",
+    "whatWeDid": "What we did",
+    "outcome": "The outcome",
+    "practices": "Practices involved",
+    "nextCase": "Next case",
+    "discoverProduct": "Discover the product",
+    "relatedWork": "Related work",
+    "filterLabel": "Filter by industry"
+  },
+  "Insights": {
+    "minRead": "min read",
+    "share": "Share",
+    "copyLink": "Copy link",
+    "linkCopied": "Link copied",
+    "related": "Related insights",
+    "featured": "Featured",
+    "readArticle": "Read the article",
+    "all": "All",
+    "filterLabel": "Filter by category",
+    "shareOnLinkedIn": "Share on LinkedIn",
+    "categories": {
+      "news": "News",
+      "guides": "Guides",
+      "product-updates": "Product updates"
+    }
+  },
+  "Legal": {
+    "notice": "Legal notice",
+    "privacy": "Privacy policy",
+    "updated": "Last updated",
+    "onThisPage": "On this page"
+  },
+  "PageNav": {
+    "intro": "Introduction",
+    "onThisPage": "On this page",
+    "label": "Page navigation",
+    "backToTop": "Back to top",
+    "article": "Article",
+    "project": "The project",
+    "reachUs": "Get in touch",
+    "contentsLabel": "Page contents, section {current} of {total}: {label}"
+  },
+  "Consent": {
+    "banner": {
+      "title": "Your data, your choice",
+      "text": "With your agreement, we measure this site’s audience (without cookies) and can show the Brevo booking calendar. Nothing optional runs until you choose. You can change your mind at any time with “Cookie settings”, at the bottom of every page.",
+      "refuseAll": "Refuse all",
+      "acceptAll": "Accept all",
+      "customise": "Customise",
+      "policy": "Privacy policy"
+    },
+    "settings": {
+      "title": "Cookie settings",
+      "intro": "Choose what you allow. Essential storage is always on: the site cannot work without it. Your choice is kept for six months, and you can change it at any time.",
+      "services": "Services:",
+      "alwaysOn": "Always on",
+      "save": "Save my choices",
+      "refuseAll": "Refuse all",
+      "acceptAll": "Accept all",
+      "close": "Close",
+      "gpc": "Your browser sends a Global Privacy Control signal: everything optional stays off unless you choose otherwise.",
+      "categories": {
+        "essential": {
+          "title": "Essential",
+          "text": "Your language, your theme, your privacy choice, the protection of the contact form against bots and error reports without personal data.",
+          "services": "Digital House Company, Cloudflare Turnstile, Sentry"
+        },
+        "analytics": {
+          "title": "Audience measurement",
+          "text": "Anonymous page views and performance measurements, to improve the site. No cookies, no tracking from one site to another.",
+          "services": "Vercel Web Analytics, Vercel Speed Insights"
+        },
+        "external": {
+          "title": "External content",
+          "text": "The Brevo booking calendar, on the contact page. Once loaded, Brevo may set its own cookies.",
+          "services": "Brevo Meetings"
+        }
+      }
+    },
+    "footer": "Cookie settings"
+  }
+}

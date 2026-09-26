@@ -1,0 +1,381 @@
+{
+  "Metadata": {
+    "title": "Digital House Company | Cabinet de transformation IA",
+    "description": "Cabinet indépendant de transformation IA en Europe et en Afrique : de la stratégie à la production, des systèmes IA utiles, gouvernés et adoptés.",
+    "ogTitle": "La transformation IA, de la stratégie à la production"
+  },
+  "Nav": {
+    "expertise": "Expertises",
+    "products": "Produits",
+    "industries": "Secteurs",
+    "work": "Réalisations",
+    "academy": "Academy",
+    "company": "Entreprise",
+    "about": "À propos",
+    "sovereignty": "Souveraineté",
+    "insights": "Ressources",
+    "contact": "Contact",
+    "expertiseFeatured": {
+      "title": "Souveraineté & confiance",
+      "body": "La performance, sans dépendance invisible.",
+      "link": "Découvrir notre approche"
+    },
+    "productsFeatured": {
+      "body": "Des besoins terrain aux produits maison.",
+      "link": "Tous les produits"
+    },
+    "industriesFeatured": {
+      "body": "Huit environnements, une exigence : des systèmes réellement utilisés.",
+      "link": "Tous les secteurs"
+    },
+    "aboutDescription": "Qui nous sommes, comment nous travaillons, où nous intervenons.",
+    "sovereigntyDescription": "Notre approche de l’indépendance des données, du cloud et de l’IA.",
+    "insightsDescription": "Analyses, guides et actualités du terrain.",
+    "contactDescription": "Parlez-nous de votre projet.",
+    "companyFeatured": {
+      "title": "Indépendants. Ancrés en Europe et en Afrique."
+    }
+  },
+  "Header": {
+    "bookCall": "Prendre rendez-vous",
+    "menu": "Menu",
+    "close": "Fermer",
+    "darkMode": "Passer en mode sombre",
+    "lightMode": "Passer en mode clair",
+    "language": "Langue",
+    "skip": "Aller au contenu",
+    "view": "Voir"
+  },
+  "LocaleSwitcher": {
+    "en": "EN",
+    "fr": "FR"
+  },
+  "Footer": {
+    "cta": "Transformons votre ambition IA en systèmes que vos équipes utilisent vraiment.",
+    "writeToUs": "Ou écrivez-nous",
+    "columns": {
+      "expertise": "Expertises",
+      "products": "Produits",
+      "company": "Entreprise",
+      "contact": "Contact"
+    },
+    "localTime": "Heure locale",
+    "legal": "© {year} Digital House Company. Tous droits réservés. TVA BE 0788.226.057",
+    "legalNotice": "Mentions légales",
+    "privacy": "Politique de confidentialité"
+  },
+  "NotFound": {
+    "title": "Cette page s’est égarée.",
+    "body": "Le lien est peut-être ancien, ou la page a changé d’adresse. Reprenons le bon chemin.",
+    "cta": "Retour à l’accueil"
+  },
+  "Error": {
+    "title": "Un problème est survenu de notre côté.",
+    "body": "Merci de réessayer dans un instant.",
+    "retry": "Réessayer"
+  },
+  "Contact": {
+    "eyebrow": "Contact",
+    "title": "Parlons de votre projet.",
+    "lead": "Réservez un créneau directement dans notre agenda, ou écrivez-nous. Nous lisons chaque demande et y répondons personnellement.",
+    "tabs": {
+      "label": "Comment souhaitez-vous nous contacter ?",
+      "book": "Prendre rendez-vous",
+      "message": "Envoyer un message"
+    },
+    "calendar": {
+      "intro": "Choisissez le créneau qui vous convient.",
+      "show": "Afficher l’agenda",
+      "cookies": "L’agenda est fourni par Brevo. L’afficher active « Contenus externes » dans vos paramètres de cookies : Brevo peut alors déposer ses propres cookies.",
+      "unavailable": "La réservation en ligne est momentanément indisponible. Écrivez-nous et nous vous proposerons un créneau.",
+      "openForm": "Envoyer un message",
+      "frameTitle": "Prendre rendez-vous : agenda Brevo"
+    },
+    "details": {
+      "title": "Coordonnées",
+      "email": "E-mail",
+      "phone": "Téléphone",
+      "offices": "Bureaux",
+      "follow": "Suivez-nous"
+    },
+    "fields": {
+      "name": "Nom complet",
+      "email": "E-mail professionnel",
+      "company": "Entreprise",
+      "phone": "Téléphone (facultatif)",
+      "topic": "Sur quoi pouvons-nous vous aider ?",
+      "product": "Produit",
+      "message": "Votre message",
+      "messageHelp": "Parlez-nous de votre contexte, de vos objectifs et de votre calendrier.",
+      "consentBefore": "J’accepte que Digital House Company utilise ces informations pour répondre à ma demande, comme décrit dans la ",
+      "consentLink": "politique de confidentialité",
+      "consentAfter": ".",
+      "honeypot": "Laissez ce champ vide",
+      "counter": "{count} / 3 000"
+    },
+    "topics": {
+      "advise": "Stratégie & conseil",
+      "build": "Construction & intégration",
+      "operate": "Services managés",
+      "train": "Formation",
+      "product-demo": "Démo produit",
+      "other": "Autre sujet"
+    },
+    "submit": "Envoyer le message",
+    "sending": "Envoi en cours",
+    "errors": {
+      "name": "Merci d’indiquer votre nom.",
+      "email": "Merci d’indiquer une adresse e-mail valide.",
+      "company": "Merci d’indiquer votre entreprise.",
+      "topic": "Merci de choisir un sujet.",
+      "product": "Merci de choisir un produit.",
+      "messageShort": "Dites-nous-en un peu plus (20 caractères minimum).",
+      "messageLong": "Votre message est trop long (3 000 caractères maximum).",
+      "consent": "Merci d’accepter pour continuer.",
+      "turnstile": "Merci de compléter la vérification de sécurité."
+    },
+    "success": {
+      "title": "Message envoyé.",
+      "text": "Merci. Nous revenons vers vous personnellement, et une confirmation vous attend dans votre boîte de réception."
+    },
+    "failure": "Votre message n’a pas pu être envoyé. Réessayez, ou écrivez-nous à hello@dhcompany.pro.",
+    "email": {
+      "subject": "Nous avons bien reçu votre message",
+      "hello": "Bonjour {name},",
+      "thanks": "Merci d’avoir contacté Digital House Company. Nous avons bien reçu votre message et vous répondrons personnellement.",
+      "copyIntro": "Voici une copie de votre message :",
+      "signature": "L’équipe Digital House Company",
+      "internalSubject": "Nouvelle demande : {topic}, {name} ({company})"
+    }
+  },
+  "Method": {
+    "checklist": [
+      "Priorités métier",
+      "Données disponibles",
+      "Contraintes & risques",
+      "Gains rapides identifiés"
+    ],
+    "prototype": {
+      "generating": "Prototype en cours",
+      "items": [
+        "Données connectées",
+        "Revue de sécurité",
+        "Prêt pour le pilote"
+      ]
+    },
+    "curve": {
+      "title": "Utilisateurs actifs par semaine",
+      "pilot": "Pilote",
+      "rollout": "Déploiement",
+      "dailyUse": "Usage quotidien"
+    },
+    "runbook": {
+      "items": [
+        "Supervision",
+        "Sauvegardes vérifiées",
+        "Évaluation du modèle",
+        "Compétences transmises"
+      ],
+      "running": "En cours",
+      "ok": "OK"
+    }
+  },
+  "Expertise": {
+    "practices": "Pratiques",
+    "formats": "Formats de mission",
+    "related": "Produits associés",
+    "nextPractice": "Pôle suivant",
+    "explore": "Découvrir"
+  },
+  "Products": {
+    "problem": "Le problème",
+    "solution": "Notre solution",
+    "features": "Fonctionnalités",
+    "useCases": "Cas d’usage",
+    "audience": "Pour qui",
+    "faq": "Questions fréquentes",
+    "requestDemo": "Demander une démo",
+    "talkToExpert": "Parler à un expert",
+    "nextProduct": "Produit suivant",
+    "saas": "Produits SaaS",
+    "hubs": "Hubs ouverts",
+    "newTab": "S’ouvre dans un nouvel onglet"
+  },
+  "Industries": {
+    "useCases": "Cas d’usage",
+    "tools": "Outils que nous maîtrisons",
+    "compliance": "Conformité concernée",
+    "practices": "Pôles mobilisés",
+    "nextIndustry": "Secteur suivant"
+  },
+  "Stage": {
+    "formia": {
+      "objectiveLabel": "Objectif pédagogique",
+      "objective": "Former les équipes commerciales aux assistants IA",
+      "modules": [
+        {
+          "name": "Module 1 : Fondamentaux",
+          "duration": "2 h"
+        },
+        {
+          "name": "Module 2 : Cas pratiques",
+          "duration": "3 h"
+        },
+        {
+          "name": "Module 3 : Déploiement",
+          "duration": "2 h"
+        }
+      ],
+      "assessment": "Évaluation",
+      "ready": "Prêt à valider",
+      "audienceLabel": "Adapté à",
+      "audience": ["Équipes commerciales", "Retail", "Débutant", "7 h"],
+      "complianceLabel": "Structure de certification",
+      "checks": [
+        "Objectifs pédagogiques",
+        "Séquences et durées",
+        "Modalités d’évaluation",
+        "Validation du formateur"
+      ],
+      "manual": "Conception manuelle",
+      "withFormia": "Avec FormIA",
+      "manualValue": "20 h",
+      "formiaValue": "4 h",
+      "saved": "−80 %"
+    },
+    "jurisis": {
+      "brand": "Jurisis",
+      "confidential": "Confidentiel",
+      "greeting": "Je m’appelle Jurisis, comment puis-je vous aider ?",
+      "query": "Résume les obligations du bailleur dans ce contrat",
+      "file": "contrat-de-bail.pdf",
+      "analysing": "Analyse du document",
+      "analysed": "12 pages analysées",
+      "intro": "Selon ce bail, le bailleur doit :",
+      "answer": [
+        "Délivrer un logement en bon état",
+        "Assurer les grosses réparations",
+        "Garantir une jouissance paisible"
+      ],
+      "sources": "Sources",
+      "items": [
+        "Code civil, art. 1719",
+        "Code civil, art. 1720",
+        "Contrat, art. 7"
+      ],
+      "placeholder": "Écrire votre message…",
+      "send": "Envoyer"
+    },
+    "indibot": {
+      "online": "En ligne",
+      "visitor": "Bonjour, je voudrais un devis pour un nouveau site.",
+      "question": "Avec plaisir. Quel type de projet ?",
+      "choices": ["Site vitrine", "E-commerce", "Refonte"],
+      "reply": "C’est noté. Je transmets votre demande à l’équipe.",
+      "lead": "Fiche prospect",
+      "fields": [
+        {
+          "label": "Besoin",
+          "value": "Nouveau site"
+        },
+        {
+          "label": "Type",
+          "value": "E-commerce"
+        }
+      ],
+      "pending": "Qualification",
+      "qualified": "Lead qualifié",
+      "handover": "Transmis à l’équipe commerciale",
+      "channels": "Aussi sur",
+      "channelList": ["Site web", "WhatsApp", "Événements"]
+    }
+  },
+  "Work": {
+    "viewCase": "Voir le projet",
+    "all": "Tous",
+    "client": "Client",
+    "industry": "Secteur",
+    "location": "Localisation",
+    "scope": "Périmètre",
+    "challenge": "L’enjeu",
+    "whatWeDid": "Ce que nous avons fait",
+    "outcome": "Le résultat",
+    "practices": "Pôles mobilisés",
+    "nextCase": "Projet suivant",
+    "discoverProduct": "Découvrir le produit",
+    "relatedWork": "Réalisations associées",
+    "filterLabel": "Filtrer par secteur"
+  },
+  "Insights": {
+    "minRead": "min de lecture",
+    "share": "Partager",
+    "copyLink": "Copier le lien",
+    "linkCopied": "Lien copié",
+    "related": "À lire aussi",
+    "featured": "À la une",
+    "readArticle": "Lire l’article",
+    "all": "Tous",
+    "filterLabel": "Filtrer par catégorie",
+    "shareOnLinkedIn": "Partager sur LinkedIn",
+    "categories": {
+      "news": "Actualités",
+      "guides": "Guides",
+      "product-updates": "Produits"
+    }
+  },
+  "Legal": {
+    "notice": "Mentions légales",
+    "privacy": "Politique de confidentialité",
+    "updated": "Dernière mise à jour",
+    "onThisPage": "Sur cette page"
+  },
+  "PageNav": {
+    "intro": "Introduction",
+    "onThisPage": "Sur cette page",
+    "label": "Navigation dans la page",
+    "backToTop": "Haut de page",
+    "article": "Article",
+    "project": "Le projet",
+    "reachUs": "Nous joindre",
+    "contentsLabel": "Sommaire de la page, section {current} sur {total} : {label}"
+  },
+  "Consent": {
+    "banner": {
+      "title": "Vos données, votre choix",
+      "text": "Avec votre accord, nous mesurons l’audience du site (sans cookie) et pouvons afficher l’agenda de réservation Brevo. Rien de facultatif ne s’active avant votre choix. Vous pouvez le modifier à tout moment via « Paramètres des cookies », en bas de chaque page.",
+      "refuseAll": "Tout refuser",
+      "acceptAll": "Tout accepter",
+      "customise": "Personnaliser",
+      "policy": "Politique de confidentialité"
+    },
+    "settings": {
+      "title": "Paramètres des cookies",
+      "intro": "Choisissez ce que vous autorisez. Le stockage essentiel est toujours actif : le site ne peut pas fonctionner sans lui. Votre choix est conservé six mois et vous pouvez le modifier à tout moment.",
+      "services": "Services :",
+      "alwaysOn": "Toujours actifs",
+      "save": "Enregistrer mes choix",
+      "refuseAll": "Tout refuser",
+      "acceptAll": "Tout accepter",
+      "close": "Fermer",
+      "gpc": "Votre navigateur envoie un signal Global Privacy Control : tout ce qui est facultatif reste désactivé, sauf si vous en décidez autrement.",
+      "categories": {
+        "essential": {
+          "title": "Essentiels",
+          "text": "Votre langue, votre thème, votre choix de confidentialité, la protection du formulaire de contact contre les robots et les rapports d’erreur sans donnée personnelle.",
+          "services": "Digital House Company, Cloudflare Turnstile, Sentry"
+        },
+        "analytics": {
+          "title": "Mesure d’audience",
+          "text": "Des pages vues et des mesures de performance anonymes, pour améliorer le site. Sans cookie, sans suivi d’un site à l’autre.",
+          "services": "Vercel Web Analytics, Vercel Speed Insights"
+        },
+        "external": {
+          "title": "Contenus externes",
+          "text": "L’agenda de réservation Brevo, sur la page contact. Une fois chargé, Brevo peut déposer ses propres cookies.",
+          "services": "Brevo Meetings"
+        }
+      }
+    },
+    "footer": "Paramètres des cookies"
+  }
+}

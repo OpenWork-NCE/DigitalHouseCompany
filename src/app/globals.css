@@ -1,0 +1,777 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "lenis/dist/lenis.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * The home scene layout (pinned, layered). Without JavaScript or under reduced
+ * motion the same markup falls back to a static stacked document.
+ */
+@custom-variant cine {
+  @media (prefers-reduced-motion: no-preference) {
+    html[data-js] & {
+      @slot;
+    }
+  }
+}
+
+/* Brand values from public/brand/tokens.json: accent #6C3BFF, black #121212, white #F7F7F5. */
+:root {
+  --bg: #f7f7f5;
+  --bg-pale: #f0eef7;
+  --surface: #ffffff;
+  --surface-2: #efefeb;
+  --ink: #121212;
+  --ink-2: #3a3a40;
+  --ink-muted: #6b6a72;
+  --line: rgba(18, 18, 18, 0.1);
+  --line-strong: rgba(18, 18, 18, 0.18);
+  --accent: #6c3bff;
+  --accent-hover: #5a2bea;
+  --accent-fg: #ffffff;
+  --accent-soft: #eee8ff;
+  --accent-text: #5b2ee6;
+  --focus: #6c3bff;
+  --inverse-bg: #121212;
+  --inverse-ink: #f7f7f5;
+  --success: #1f8f5a;
+  --success-soft: #e3f4eb;
+  /* #1f8f5a is 3.6:1 on --success-soft: green text uses this darker step (4.7:1). */
+  --success-text: #1a794c;
+
+  --page-bg: var(--bg);
+  --grain-image: url("/brand/overlays/grain-on-light.png");
+  --grain-opacity: 0.05;
+
+  --radius: 16px;
+
+  --dur-1: 150ms;
+  --dur-2: 300ms;
+  --dur-3: 500ms;
+  --dur-4: 800ms;
+
+  --container-max: 1440px;
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --grid-gap: clamp(1rem, 2vw, 2rem);
+  --section-y: clamp(2.5rem, 5vw, 5rem);
+  /* Vertical padding of every page hero, which forces no minimum height. */
+  --hero-y: clamp(2rem, 5vw, 4.5rem);
+  --header-h: 64px;
+
+  /*
+   * Elevation (applied through the elev-* utilities, never case by case).
+   * Light: layered shadows. Dark and inverse surfaces redefine them below:
+   * a cast shadow does not read there, a top inner rim does.
+   */
+  --elev-0: none;
+  --elev-1-border: rgba(18, 18, 18, 0.08);
+  --elev-1:
+    0 1px 2px rgba(18, 18, 18, 0.04), 0 4px 12px -2px rgba(18, 18, 18, 0.06),
+    0 12px 32px -12px rgba(18, 18, 18, 0.1);
+  --elev-2-border: rgba(18, 18, 18, 0.1);
+  --elev-2:
+    0 2px 4px rgba(18, 18, 18, 0.05), 0 8px 20px -4px rgba(18, 18, 18, 0.08),
+    0 24px 56px -16px rgba(18, 18, 18, 0.16);
+
+  /* shadcn/ui aliases, so the generated primitives follow the brand tokens. */
+  --background: var(--bg);
+  --foreground: var(--ink);
+  --card: var(--surface);
+  --card-foreground: var(--ink);
+  --popover: var(--surface);
+  --popover-foreground: var(--ink);
+  --primary: var(--accent);
+  --primary-foreground: var(--accent-fg);
+  --secondary: var(--surface-2);
+  --secondary-foreground: var(--ink);
+  --muted: var(--surface-2);
+  --muted-foreground: var(--ink-muted);
+  --destructive: #c62f3b;
+  --border: var(--line);
+  --input: var(--ink-muted);
+  --ring: var(--focus);
+}
+
+.dark {
+  --bg: #121212;
+  --bg-pale: #17151e;
+  --surface: #1a1a1d;
+  --surface-2: #222226;
+  --ink: #f7f7f5;
+  --ink-2: #d6d6d9;
+  --ink-muted: #9a99a3;
+  --line: rgba(247, 247, 245, 0.1);
+  --line-strong: rgba(247, 247, 245, 0.18);
+  --accent: #6c3bff;
+  --accent-hover: #7f55ff;
+  --accent-fg: #ffffff;
+  --accent-soft: #231a3d;
+  --accent-text: #a68cff;
+  --focus: #a68cff;
+  --inverse-bg: #0b0b0c;
+  --inverse-ink: #f7f7f5;
+  --success: #3cc98a;
+  --success-soft: #12301f;
+  --success-text: #3cc98a;
+
+  --grain-image: url("/brand/overlays/grain-on-dark.png");
+  --grain-opacity: 0.07;
+  --destructive: #ff6b75;
+
+  --elev-1-border: var(--line);
+  --elev-1: inset 0 1px 0 rgba(247, 247, 245, 0.04);
+  --elev-2-border: var(--line-strong);
+  --elev-2: inset 0 1px 0 rgba(247, 247, 245, 0.04);
+}
+
+html[data-wash="pale"] {
+  --page-bg: var(--bg-pale);
+}
+
+@media (min-width: 768px) {
+  :root {
+    --header-h: 72px;
+  }
+}
+
+/* Inverse surfaces keep the dark palette in both themes. */
+.tone-inverse {
+  --ink: #f7f7f5;
+  --ink-2: #d6d6d9;
+  --ink-muted: #9a99a3;
+  --line: rgba(247, 247, 245, 0.1);
+  --line-strong: rgba(247, 247, 245, 0.18);
+  --accent-hover: #7f55ff;
+  --accent-soft: #231a3d;
+  --accent-text: #a68cff;
+  --focus: #a68cff;
+  --surface: #1a1a1d;
+  --surface-2: #222226;
+  --page-bg: var(--inverse-bg);
+  --bg: var(--inverse-bg);
+  --foreground: var(--ink);
+  --muted-foreground: var(--ink-muted);
+  --border: var(--line);
+  --input: var(--ink-muted);
+  --ring: var(--focus);
+  --elev-1-border: var(--line);
+  --elev-1: inset 0 1px 0 rgba(247, 247, 245, 0.04);
+  --elev-2-border: var(--line-strong);
+  --elev-2: inset 0 1px 0 rgba(247, 247, 245, 0.04);
+  background-color: var(--inverse-bg);
+  color: var(--ink);
+}
+
+/*
+ * Registered so the colour wash tweens the token itself:
+ * html[data-wash] swaps the value, every var(--page-bg) follows.
+ */
+@property --page-bg {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f7f7f5;
+}
+
+html {
+  transition: --page-bg 1200ms var(--ease-inout);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg-pale: var(--bg-pale);
+  --color-page: var(--page-bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-muted: var(--ink-muted);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-fg: var(--accent-fg);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-text: var(--accent-text);
+  --color-focus: var(--focus);
+  --color-inverse-bg: var(--inverse-bg);
+  --color-inverse-ink: var(--inverse-ink);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-success-text: var(--success-text);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* --font-display and --font-body come from next/font on <html>. */
+  --font-sans: var(--font-body);
+  --font-heading: var(--font-display);
+}
+
+/* Emitted on :root by Tailwind, and usable as rounded-* and ease-* utilities. */
+@theme static {
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-inout: cubic-bezier(0.76, 0, 0.24, 1);
+  --ease-ui: cubic-bezier(0.2, 0, 0, 1);
+  --ease-fill: cubic-bezier(0.25, 1, 0.3, 1);
+}
+
+@layer base {
+  * {
+    @apply border-line;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color-scheme: light;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  body {
+    min-height: 100dvh;
+    background-color: var(--page-bg);
+    color: var(--ink);
+    font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+    font-optical-sizing: auto;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background-color: var(--accent);
+    color: var(--accent-fg);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 3px;
+  }
+
+  [id] {
+    scroll-margin-top: calc(var(--header-h) + 1rem);
+  }
+}
+
+/* Typography scale */
+@utility type-display-xl {
+  font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  font-size: clamp(3.5rem, 2rem + 6vw, 8.5rem);
+  line-height: 0.92;
+  letter-spacing: -0.04em;
+  font-weight: 800;
+  font-optical-sizing: auto;
+  text-wrap: balance;
+}
+
+@utility type-display {
+  font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  font-size: clamp(2.75rem, 1.8rem + 4vw, 6rem);
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+  font-weight: 800;
+  font-optical-sizing: auto;
+  text-wrap: balance;
+}
+
+@utility type-h1 {
+  font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  font-size: clamp(2.25rem, 1.6rem + 2.6vw, 4rem);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  font-weight: 800;
+  font-optical-sizing: auto;
+  text-wrap: balance;
+}
+
+@utility type-h2 {
+  font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  font-size: clamp(1.875rem, 1.4rem + 1.8vw, 3rem);
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  font-weight: 700;
+  font-optical-sizing: auto;
+  text-wrap: balance;
+}
+
+@utility type-h3 {
+  font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  font-size: clamp(1.375rem, 1.2rem + 0.7vw, 1.75rem);
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  font-weight: 700;
+  font-optical-sizing: auto;
+  text-wrap: balance;
+}
+
+@utility type-lead {
+  font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  font-size: clamp(1.1875rem, 1.1rem + 0.35vw, 1.375rem);
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--ink-2);
+  max-width: 62ch;
+  text-wrap: pretty;
+}
+
+@utility type-body {
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 62ch;
+  text-wrap: pretty;
+}
+
+@utility type-small {
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+@utility type-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.75rem;
+  line-height: 1;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+
+  &::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    flex: none;
+    border-radius: 9999px;
+    background-color: var(--accent);
+  }
+}
+
+@utility container-site {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+@utility grid-site {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+}
+
+/*
+ * Elevation levels. 0: flat, --line border. 1: cards at rest, heroes'
+ * frames. 2: floating elements (menus, page navigation, proofs, stages).
+ * The element keeps its own background and radius.
+ */
+@property --elev-tint {
+  syntax: "*";
+  inherits: false;
+}
+
+@utility elev-0 {
+  border: 1px solid var(--elev-tint, var(--line));
+  box-shadow: var(--elev-0);
+}
+
+@utility elev-1 {
+  border: 1px solid var(--elev-tint, var(--elev-1-border));
+  box-shadow: var(--elev-1);
+}
+
+@utility elev-2 {
+  border: 1px solid var(--elev-tint, var(--elev-2-border));
+  box-shadow: var(--elev-2);
+}
+
+/* Accent variant (lit nodes, levers, our solution): same shadow, accent border. */
+@utility elev-accent {
+  --elev-tint: var(--accent);
+}
+
+/*
+ * Interactive card on level 1: on hover or keyboard focus, a level 2 layer
+ * (a pseudo-element, only its opacity moves) fades in and the card rises
+ * 2px. The card must not clip its overflow, or the layer's shadow is cut:
+ * media inside clip themselves.
+ */
+@utility elev-hover {
+  position: relative;
+  isolation: isolate;
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    z-index: -1;
+    border: 1px solid var(--elev-2-border);
+    border-radius: inherit;
+    box-shadow: var(--elev-2);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity var(--dur-2) var(--ease-ui);
+  }
+
+  &:has(:focus-visible)::after {
+    opacity: 1;
+  }
+
+  @media (hover: hover) {
+    &:hover::after {
+      opacity: 1;
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    transition: translate var(--dur-2) var(--ease-ui);
+
+    &:has(:focus-visible) {
+      translate: 0 -2px;
+    }
+
+    @media (hover: hover) {
+      &:hover {
+        translate: 0 -2px;
+      }
+    }
+  }
+}
+
+/*
+ * Elements animated in by GSAP start hidden only once JavaScript has run,
+ * so the page stays readable without it.
+ */
+html[data-js] [data-animate="fade"] {
+  opacity: 0;
+}
+
+html[data-js] [data-split]:not([data-split-ready]) {
+  visibility: hidden;
+}
+
+/*
+ * Hero entrances (trigger "load") only play when the page arrives under the
+ * transition curtain. A direct load paints them at once: they are the LCP.
+ */
+html[data-js]:not([data-curtain]) [data-split][data-trigger="load"] {
+  visibility: visible;
+}
+
+html[data-js]:not([data-curtain]) [data-animate="clip"][data-trigger="load"] {
+  clip-path: none;
+}
+
+html[data-js] [data-reveal-group] > * {
+  opacity: 0;
+}
+
+html[data-js] [data-animate="clip"] {
+  clip-path: var(--clip-from);
+}
+
+html[data-js] [data-draw-root] [data-draw="true"] {
+  visibility: hidden;
+}
+
+html[data-js] footer[data-offstage] {
+  visibility: hidden;
+}
+
+html[data-js] [data-animate="rule"] {
+  transform: scaleX(0);
+}
+
+/* Home scene: initial states before GSAP takes over, static values otherwise. */
+[data-home-scene] [data-role="status"] {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html[data-js] [data-home-scene] [data-role="status"] {
+    opacity: 0;
+  }
+
+  html[data-js] [data-home-scene] [data-intro="matter"] {
+    opacity: 0.7;
+    transform: scale(1.15);
+  }
+
+  html[data-js] [data-home-scene] [data-intro="fade"],
+  html[data-js] [data-home-scene] [data-intro="eyebrow"] {
+    opacity: 0;
+  }
+}
+
+/* Grain */
+.grain-layer {
+  position: fixed;
+  inset: -10%;
+  z-index: 80;
+  pointer-events: none;
+  background-image: var(--grain-image);
+  background-repeat: repeat;
+  background-size: 256px 256px;
+  opacity: var(--grain-opacity);
+  animation: grain-shift 0.4s steps(4) infinite;
+}
+
+@keyframes grain-shift {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  25% {
+    transform: translate3d(-2%, 1%, 0);
+  }
+  50% {
+    transform: translate3d(1%, -2%, 0);
+  }
+  75% {
+    transform: translate3d(-1%, -1%, 0);
+  }
+  100% {
+    transform: translate3d(-2%, 0, 0);
+  }
+}
+
+/* Marquee */
+.marquee {
+  --marquee-duration: 40s;
+  display: flex;
+  overflow: hidden;
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    #000 12%,
+    #000 88%,
+    transparent 100%
+  );
+}
+
+.marquee-track {
+  display: flex;
+  flex: none;
+  min-width: max-content;
+  animation: marquee-x var(--marquee-duration) linear infinite;
+}
+
+.marquee[data-direction="reverse"] .marquee-track {
+  animation-direction: reverse;
+}
+
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes marquee-x {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+/* Mega menu columns, staggered with --i */
+.mega-col {
+  animation: mega-col-in var(--dur-3) var(--ease-out) both;
+  animation-delay: calc(var(--i, 0) * 40ms + 80ms);
+}
+
+@keyframes mega-col-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Preloader: visible only when the boot script flagged a first visit. */
+.preloader {
+  display: none;
+}
+
+html[data-preload] .preloader {
+  display: grid;
+  /* Failsafe if the client never hydrates: the cover steps aside. */
+  animation: preloader-failsafe 0s linear 6s forwards;
+}
+
+@keyframes preloader-failsafe {
+  to {
+    visibility: hidden;
+  }
+}
+
+/* The custom cursor replaces the native one only once it is mounted. */
+html[data-cursor-active],
+html[data-cursor-active] * {
+  cursor: none !important;
+}
+
+html[data-cursor-active] :is(input, textarea, [contenteditable="true"]) {
+  cursor: text !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:focus-within {
+    scroll-behavior: auto;
+  }
+
+  [data-animate],
+  html[data-js] [data-animate],
+  html[data-js] [data-reveal-group] > * {
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+  }
+
+  html[data-js] [data-split]:not([data-split-ready]),
+  html[data-js] [data-draw-root] [data-draw="true"] {
+    visibility: visible;
+  }
+
+  .marquee-track,
+  .grain-layer,
+  .mega-col {
+    animation: none !important;
+  }
+
+  html {
+    transition: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+/*
+ * Grid warp, in CSS: the neighbours of the hovered or
+ * focused card spread 6px apart; the card's own 2px rise and level 2 come
+ * from elev-hover. `translate` composes with the transform Reveal leaves on
+ * each item.
+ */
+@media (hover: hover) and (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
+  .grid-warp > * {
+    transition: translate var(--dur-3) var(--ease-out);
+  }
+
+  .grid-warp > :is(:hover, :focus-within) ~ * {
+    translate: 6px 0;
+  }
+
+  .grid-warp > :has(~ :is(:hover, :focus-within)) {
+    translate: -6px 0;
+  }
+}
+
+/*
+ * View Transitions, used only by the case card to case hero morph:
+ * the shared cover morphs, the rest of the page cross-fades. Reduced motion
+ * never starts one (the curtain's 150ms fade applies instead).
+ */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.4s;
+  animation-timing-function: var(--ease-out);
+}
+
+::view-transition-group(*) {
+  animation-duration: 0.7s;
+  animation-timing-function: var(--ease-out);
+}
+
+/*
+ * Page navigation (BackToTop): hidden under the menus, the preloader and
+ * the page curtain. Its rows enter in a 30ms stagger when the panel opens.
+ */
+html:is([data-preload], [data-curtain]) [data-page-nav],
+html:has(header[data-menu-open]) [data-page-nav] {
+  visibility: hidden;
+  opacity: 0;
+}
+
+[data-page-nav] .nav-row {
+  opacity: 0;
+  translate: 0 6px;
+  transition:
+    opacity var(--dur-2) var(--ease-out),
+    translate var(--dur-2) var(--ease-out);
+}
+
+[data-page-nav][data-open] .nav-row {
+  opacity: 1;
+  translate: 0 0;
+  transition-delay: calc(var(--i, 0) * 30ms + 80ms);
+}
+
+/*
+ * Jurisis mini-interface (stage-screens.tsx): the product's own green and
+ * the mint of its chat (jurisis.be). Dark values in the dark theme and on
+ * inverse surfaces, such as the product hero. Every pair is AA.
+ */
+.stage-jurisis {
+  --jr: #12715b;
+  --jr-fg: #ffffff;
+  --jr-soft: #dcf8ef;
+  --jr-text: #0e5c49;
+  --jr-line: rgba(18, 113, 91, 0.22);
+}
+
+:is(.dark, .tone-inverse) .stage-jurisis {
+  --jr-soft: #10302a;
+  --jr-text: #7ddcb8;
+  --jr-line: rgba(125, 220, 184, 0.22);
+}
+
+/* On phones the consent banner spans the foot of the screen: the page navigation steps aside. */
+@media (max-width: 767px) {
+  html[data-consent-open] [data-page-nav] {
+    visibility: hidden;
+    opacity: 0;
+  }
+}

@@ -1,0 +1,2450 @@
+[
+  {
+    "source": "01-Logos/SVG/dhc-horizontal-couleur-clair.svg",
+    "destination": "brand/logos/logo-horizontal-light.svg",
+    "usage": "Logo couleur horizontal sur fond clair",
+    "theme": "light",
+    "format": "svg",
+    "width": 933.0164,
+    "height": 288.15
+  },
+  {
+    "source": "01-Logos/SVG/dhc-horizontal-couleur-sombre.svg",
+    "destination": "brand/logos/logo-horizontal-dark.svg",
+    "usage": "Logo couleur horizontal sur fond sombre",
+    "theme": "dark",
+    "format": "svg",
+    "width": 933.0164,
+    "height": 288.15
+  },
+  {
+    "source": "01-Logos/SVG/dhc-horizontal-blanc.svg",
+    "destination": "brand/logos/logo-horizontal-white.svg",
+    "usage": "Logo horizontal monochrome blanc sur fond sombre",
+    "theme": "white",
+    "format": "svg",
+    "width": 933.0164,
+    "height": 288.15
+  },
+  {
+    "source": "01-Logos/SVG/dhc-horizontal-noir.svg",
+    "destination": "brand/logos/logo-horizontal-black.svg",
+    "usage": "Logo horizontal monochrome noir sur fond clair",
+    "theme": "black",
+    "format": "svg",
+    "width": 933.0164,
+    "height": 288.15
+  },
+  {
+    "source": "01-Logos/SVG/dhc-symbole-couleur-clair.svg",
+    "destination": "brand/logos/logo-symbol-light.svg",
+    "usage": "Symbole couleur sur fond clair",
+    "theme": "light",
+    "format": "svg",
+    "width": 641.05,
+    "height": 288.15
+  },
+  {
+    "source": "01-Logos/SVG/dhc-symbole-couleur-sombre.svg",
+    "destination": "brand/logos/logo-symbol-dark.svg",
+    "usage": "Symbole couleur sur fond sombre",
+    "theme": "dark",
+    "format": "svg",
+    "width": 641.05,
+    "height": 288.15
+  },
+  {
+    "source": "01-Logos/SVG/dhc-symbole-blanc.svg",
+    "destination": "brand/logos/logo-symbol-white.svg",
+    "usage": "Symbole monochrome blanc sur fond sombre",
+    "theme": "white",
+    "format": "svg",
+    "width": 641.05,
+    "height": 288.15
+  },
+  {
+    "source": "01-Logos/SVG/dhc-symbole-noir.svg",
+    "destination": "brand/logos/logo-symbol-black.svg",
+    "usage": "Symbole monochrome noir sur fond clair",
+    "theme": "black",
+    "format": "svg",
+    "width": 641.05,
+    "height": 288.15
+  },
+  {
+    "source": "02-Digital/Favicon/favicon.svg",
+    "destination": "icons/favicon.svg",
+    "usage": "Favicon DHC complet",
+    "theme": "light",
+    "format": "svg",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "source": "02-Digital/Favicon/favicon.ico",
+    "destination": "icons/favicon.ico",
+    "usage": "Favicon DHC complet",
+    "theme": "light",
+    "format": "ico",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "source": "02-Digital/Favicon/favicon-16.png",
+    "destination": "icons/favicon-16.png",
+    "usage": "Favicon DHC complet",
+    "theme": "light",
+    "format": "png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "source": "02-Digital/Favicon/favicon-24.png",
+    "destination": "icons/favicon-24.png",
+    "usage": "Favicon DHC complet",
+    "theme": "light",
+    "format": "png",
+    "width": 24,
+    "height": 24
+  },
+  {
+    "source": "02-Digital/Favicon/favicon-32.png",
+    "destination": "icons/favicon-32.png",
+    "usage": "Favicon DHC complet",
+    "theme": "light",
+    "format": "png",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "source": "02-Digital/Favicon/favicon-48.png",
+    "destination": "icons/favicon-48.png",
+    "usage": "Favicon DHC complet",
+    "theme": "light",
+    "format": "png",
+    "width": 48,
+    "height": 48
+  },
+  {
+    "source": "02-Digital/Favicon/favicon-64.png",
+    "destination": "icons/favicon-64.png",
+    "usage": "Favicon DHC complet",
+    "theme": "light",
+    "format": "png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "source": "02-Digital/Favicon/favicon-128.png",
+    "destination": "icons/favicon-128.png",
+    "usage": "Favicon DHC complet",
+    "theme": "light",
+    "format": "png",
+    "width": 128,
+    "height": 128
+  },
+  {
+    "source": "02-Digital/Application/apple-touch-icon.png",
+    "destination": "icons/apple-touch-icon.png",
+    "usage": "Icône Apple Touch",
+    "theme": "light",
+    "format": "png",
+    "width": 180,
+    "height": 180
+  },
+  {
+    "source": "02-Digital/Application/dhc-application-clair-192.png",
+    "destination": "icons/application-light-192.png",
+    "usage": "Icône d'application",
+    "theme": "light",
+    "format": "png",
+    "width": 192,
+    "height": 192
+  },
+  {
+    "source": "02-Digital/Application/dhc-application-clair-512.png",
+    "destination": "icons/application-light-512.png",
+    "usage": "Icône d'application",
+    "theme": "light",
+    "format": "png",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "source": "02-Digital/Application/dhc-application-sombre-192.png",
+    "destination": "icons/application-dark-192.png",
+    "usage": "Icône d'application",
+    "theme": "dark",
+    "format": "png",
+    "width": 192,
+    "height": 192
+  },
+  {
+    "source": "02-Digital/Application/dhc-application-sombre-512.png",
+    "destination": "icons/application-dark-512.png",
+    "usage": "Icône d'application",
+    "theme": "dark",
+    "format": "png",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "source": "05-Typographies/Bricolage-Grotesque/BricolageGrotesque[opsz,wdth,wght].ttf",
+    "destination": "brand/fonts/BricolageGrotesque-Variable.ttf",
+    "usage": "Titres, Bricolage Grotesque 800",
+    "theme": "brand",
+    "format": "ttf",
+    "width": null,
+    "height": null
+  },
+  {
+    "source": "05-Typographies/Host-Grotesk/HostGrotesk[wght].ttf",
+    "destination": "brand/fonts/HostGrotesk-Variable.ttf",
+    "usage": "Corps de texte, Host Grotesk",
+    "theme": "brand",
+    "format": "ttf",
+    "width": null,
+    "height": null
+  },
+  {
+    "source": "05-Typographies/IBM-Plex-Sans/IBMPlexSans[wdth,wght].ttf",
+    "destination": "brand/fonts/IBMPlexSans-Variable.ttf",
+    "usage": "Marque, IBM Plex Sans",
+    "theme": "brand",
+    "format": "ttf",
+    "width": null,
+    "height": null
+  },
+  {
+    "source": "05-Typographies/Edu-Australia-VIC-WA-NT-Hand/EduAUVICWANTHand[wght].ttf",
+    "destination": "brand/fonts/EduAustraliaVICWANTHand-Variable.ttf",
+    "usage": "Texte spécial, Edu Australia VIC WA NT Hand",
+    "theme": "brand",
+    "format": "ttf",
+    "width": null,
+    "height": null
+  },
+  {
+    "source": "05-Typographies/Bricolage-Grotesque/OFL.txt",
+    "destination": "brand/fonts/licenses/bricolage-grotesque-ofl.txt",
+    "usage": "Licence OFL Bricolage Grotesque",
+    "theme": "brand",
+    "format": "txt",
+    "width": null,
+    "height": null
+  },
+  {
+    "source": "05-Typographies/Host-Grotesk/OFL.txt",
+    "destination": "brand/fonts/licenses/host-grotesk-ofl.txt",
+    "usage": "Licence OFL Host Grotesk",
+    "theme": "brand",
+    "format": "txt",
+    "width": null,
+    "height": null
+  },
+  {
+    "source": "05-Typographies/IBM-Plex-Sans/OFL.txt",
+    "destination": "brand/fonts/licenses/ibm-plex-sans-ofl.txt",
+    "usage": "Licence OFL IBM Plex Sans",
+    "theme": "brand",
+    "format": "txt",
+    "width": null,
+    "height": null
+  },
+  {
+    "source": "05-Typographies/Edu-Australia-VIC-WA-NT-Hand/OFL.txt",
+    "destination": "brand/fonts/licenses/edu-australia-vic-wa-nt-hand-ofl.txt",
+    "usage": "Licence OFL Edu Australia VIC WA NT Hand",
+    "theme": "brand",
+    "format": "txt",
+    "width": null,
+    "height": null
+  },
+  {
+    "source": "03-Backgrounds/desktop-fhd/dhc-desktop-fhd-minimal-clair-sans-logo.svg",
+    "destination": "brand/backgrounds/desktop/minimal-light.svg",
+    "usage": "Fond plein écran desktop sans logo",
+    "theme": "light",
+    "format": "svg",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "03-Backgrounds/mobile/dhc-mobile-minimal-clair-sans-logo.svg",
+    "destination": "brand/backgrounds/mobile/minimal-light.svg",
+    "usage": "Fond plein écran mobile sans logo",
+    "theme": "light",
+    "format": "svg",
+    "width": 1080,
+    "height": 1920
+  },
+  {
+    "source": "03-Backgrounds/desktop-fhd/dhc-desktop-fhd-minimal-sombre-sans-logo.svg",
+    "destination": "brand/backgrounds/desktop/minimal-dark.svg",
+    "usage": "Fond plein écran desktop sans logo",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "03-Backgrounds/mobile/dhc-mobile-minimal-sombre-sans-logo.svg",
+    "destination": "brand/backgrounds/mobile/minimal-dark.svg",
+    "usage": "Fond plein écran mobile sans logo",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1080,
+    "height": 1920
+  },
+  {
+    "source": "03-Backgrounds/desktop-fhd/dhc-desktop-fhd-gradient-clair-sans-logo.svg",
+    "destination": "brand/backgrounds/desktop/gradient-light.svg",
+    "usage": "Fond plein écran desktop sans logo",
+    "theme": "light",
+    "format": "svg",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "03-Backgrounds/mobile/dhc-mobile-gradient-clair-sans-logo.svg",
+    "destination": "brand/backgrounds/mobile/gradient-light.svg",
+    "usage": "Fond plein écran mobile sans logo",
+    "theme": "light",
+    "format": "svg",
+    "width": 1080,
+    "height": 1920
+  },
+  {
+    "source": "03-Backgrounds/desktop-fhd/dhc-desktop-fhd-gradient-sombre-sans-logo.svg",
+    "destination": "brand/backgrounds/desktop/gradient-dark.svg",
+    "usage": "Fond plein écran desktop sans logo",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "03-Backgrounds/mobile/dhc-mobile-gradient-sombre-sans-logo.svg",
+    "destination": "brand/backgrounds/mobile/gradient-dark.svg",
+    "usage": "Fond plein écran mobile sans logo",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1080,
+    "height": 1920
+  },
+  {
+    "source": "03-Backgrounds/desktop-fhd/dhc-desktop-fhd-abstract-clair-sans-logo.svg",
+    "destination": "brand/backgrounds/desktop/abstract-light.svg",
+    "usage": "Fond plein écran desktop sans logo",
+    "theme": "light",
+    "format": "svg",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "03-Backgrounds/mobile/dhc-mobile-abstract-clair-sans-logo.svg",
+    "destination": "brand/backgrounds/mobile/abstract-light.svg",
+    "usage": "Fond plein écran mobile sans logo",
+    "theme": "light",
+    "format": "svg",
+    "width": 1080,
+    "height": 1920
+  },
+  {
+    "source": "03-Backgrounds/desktop-fhd/dhc-desktop-fhd-abstract-sombre-sans-logo.svg",
+    "destination": "brand/backgrounds/desktop/abstract-dark.svg",
+    "usage": "Fond plein écran desktop sans logo",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "03-Backgrounds/mobile/dhc-mobile-abstract-sombre-sans-logo.svg",
+    "destination": "brand/backgrounds/mobile/abstract-dark.svg",
+    "usage": "Fond plein écran mobile sans logo",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1080,
+    "height": 1920
+  },
+  {
+    "source": "Abstracts-Revisite/ai-neural-flow/dhc-ai-neural-flow-clair-landscape.svg",
+    "destination": "brand/abstracts/ai-neural-flow/desktop-light.svg",
+    "usage": "Paysage abstrait revisité, desktop",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Abstracts-Revisite/ai-neural-flow/dhc-ai-neural-flow-clair-overlay.svg",
+    "destination": "brand/abstracts/ai-neural-flow/mobile-light.svg",
+    "usage": "Overlay abstrait revisité, fond transparent",
+    "theme": "light",
+    "format": "svg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "source": "Abstracts-Revisite/ai-neural-flow/dhc-ai-neural-flow-sombre-landscape.svg",
+    "destination": "brand/abstracts/ai-neural-flow/desktop-dark.svg",
+    "usage": "Paysage abstrait revisité, desktop",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Abstracts-Revisite/ai-neural-flow/dhc-ai-neural-flow-sombre-overlay.svg",
+    "destination": "brand/abstracts/ai-neural-flow/mobile-dark.svg",
+    "usage": "Overlay abstrait revisité, fond transparent",
+    "theme": "dark",
+    "format": "svg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "source": "Abstracts-Revisite/data-grid/dhc-data-grid-clair-landscape.svg",
+    "destination": "brand/abstracts/data-grid/desktop-light.svg",
+    "usage": "Paysage abstrait revisité, desktop",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Abstracts-Revisite/data-grid/dhc-data-grid-clair-overlay.svg",
+    "destination": "brand/abstracts/data-grid/mobile-light.svg",
+    "usage": "Overlay abstrait revisité, fond transparent",
+    "theme": "light",
+    "format": "svg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "source": "Abstracts-Revisite/data-grid/dhc-data-grid-sombre-landscape.svg",
+    "destination": "brand/abstracts/data-grid/desktop-dark.svg",
+    "usage": "Paysage abstrait revisité, desktop",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Abstracts-Revisite/data-grid/dhc-data-grid-sombre-overlay.svg",
+    "destination": "brand/abstracts/data-grid/mobile-dark.svg",
+    "usage": "Overlay abstrait revisité, fond transparent",
+    "theme": "dark",
+    "format": "svg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "source": "Abstracts-Revisite/sovereign-architecture/dhc-sovereign-architecture-clair-landscape.svg",
+    "destination": "brand/abstracts/sovereign-architecture/desktop-light.svg",
+    "usage": "Paysage abstrait revisité, desktop",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Abstracts-Revisite/sovereign-architecture/dhc-sovereign-architecture-clair-overlay.svg",
+    "destination": "brand/abstracts/sovereign-architecture/mobile-light.svg",
+    "usage": "Overlay abstrait revisité, fond transparent",
+    "theme": "light",
+    "format": "svg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "source": "Abstracts-Revisite/sovereign-architecture/dhc-sovereign-architecture-sombre-landscape.svg",
+    "destination": "brand/abstracts/sovereign-architecture/desktop-dark.svg",
+    "usage": "Paysage abstrait revisité, desktop",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Abstracts-Revisite/sovereign-architecture/dhc-sovereign-architecture-sombre-overlay.svg",
+    "destination": "brand/abstracts/sovereign-architecture/mobile-dark.svg",
+    "usage": "Overlay abstrait revisité, fond transparent",
+    "theme": "dark",
+    "format": "svg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "source": "Abstracts-Revisite/europe-africa-nodes/dhc-europe-africa-nodes-clair-landscape.svg",
+    "destination": "brand/abstracts/europe-africa-nodes/desktop-light.svg",
+    "usage": "Paysage abstrait revisité, desktop",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Abstracts-Revisite/europe-africa-nodes/dhc-europe-africa-nodes-clair-overlay.svg",
+    "destination": "brand/abstracts/europe-africa-nodes/mobile-light.svg",
+    "usage": "Overlay abstrait revisité, fond transparent",
+    "theme": "light",
+    "format": "svg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "source": "Abstracts-Revisite/europe-africa-nodes/dhc-europe-africa-nodes-sombre-landscape.svg",
+    "destination": "brand/abstracts/europe-africa-nodes/desktop-dark.svg",
+    "usage": "Paysage abstrait revisité, desktop",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Abstracts-Revisite/europe-africa-nodes/dhc-europe-africa-nodes-sombre-overlay.svg",
+    "destination": "brand/abstracts/europe-africa-nodes/mobile-dark.svg",
+    "usage": "Overlay abstrait revisité, fond transparent",
+    "theme": "dark",
+    "format": "svg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "source": "Abstracts-Revisite/transformation-layers/dhc-transformation-layers-clair-landscape.svg",
+    "destination": "brand/abstracts/transformation-layers/desktop-light.svg",
+    "usage": "Paysage abstrait revisité, desktop",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Abstracts-Revisite/transformation-layers/dhc-transformation-layers-clair-overlay.svg",
+    "destination": "brand/abstracts/transformation-layers/mobile-light.svg",
+    "usage": "Overlay abstrait revisité, fond transparent",
+    "theme": "light",
+    "format": "svg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "source": "Abstracts-Revisite/transformation-layers/dhc-transformation-layers-sombre-landscape.svg",
+    "destination": "brand/abstracts/transformation-layers/desktop-dark.svg",
+    "usage": "Paysage abstrait revisité, desktop",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Abstracts-Revisite/transformation-layers/dhc-transformation-layers-sombre-overlay.svg",
+    "destination": "brand/abstracts/transformation-layers/mobile-dark.svg",
+    "usage": "Overlay abstrait revisité, fond transparent",
+    "theme": "dark",
+    "format": "svg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "source": "12-Hero-Assets/homepage/dhc-hero-homepage-wide.svg",
+    "destination": "brand/heroes/homepage/desktop-dark.svg",
+    "usage": "Héros desktop, sans texte ni logo",
+    "theme": "dark",
+    "format": "svg",
+    "width": 2560,
+    "height": 1080
+  },
+  {
+    "source": "12-Hero-Assets/homepage/dhc-hero-homepage-wide-clair.svg",
+    "destination": "brand/heroes/homepage/desktop-light.svg",
+    "usage": "Héros desktop, sans texte ni logo",
+    "theme": "light",
+    "format": "svg",
+    "width": 2560,
+    "height": 1080
+  },
+  {
+    "source": "12-Hero-Assets/homepage/dhc-hero-homepage-square.svg",
+    "destination": "brand/heroes/homepage/mobile-dark.svg",
+    "usage": "Héros mobile, sans texte ni logo",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "12-Hero-Assets/homepage/dhc-hero-homepage-square-clair.svg",
+    "destination": "brand/heroes/homepage/mobile-light.svg",
+    "usage": "Héros mobile, sans texte ni logo",
+    "theme": "light",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Hero-Assets-Revisite/product/dhc-hero-product-wide.svg",
+    "destination": "brand/heroes/product/desktop-dark.svg",
+    "usage": "Héros revisité Atelier de confiance, sans texte ni logo",
+    "theme": "dark",
+    "format": "svg",
+    "width": 2560,
+    "height": 1080
+  },
+  {
+    "source": "Hero-Assets-Revisite/product/dhc-hero-product-wide-clair.svg",
+    "destination": "brand/heroes/product/desktop-light.svg",
+    "usage": "Héros revisité Atelier de confiance, sans texte ni logo",
+    "theme": "light",
+    "format": "svg",
+    "width": 2560,
+    "height": 1080
+  },
+  {
+    "source": "Hero-Assets-Revisite/product/dhc-hero-product-square.svg",
+    "destination": "brand/heroes/product/mobile-dark.svg",
+    "usage": "Héros revisité Atelier de confiance, sans texte ni logo",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Hero-Assets-Revisite/product/dhc-hero-product-square-clair.svg",
+    "destination": "brand/heroes/product/mobile-light.svg",
+    "usage": "Héros revisité Atelier de confiance, sans texte ni logo",
+    "theme": "light",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Hero-Assets-Revisite/api/dhc-hero-api-wide.svg",
+    "destination": "brand/heroes/api/desktop-dark.svg",
+    "usage": "Héros revisité Atelier de confiance, sans texte ni logo",
+    "theme": "dark",
+    "format": "svg",
+    "width": 2560,
+    "height": 1080
+  },
+  {
+    "source": "Hero-Assets-Revisite/api/dhc-hero-api-wide-clair.svg",
+    "destination": "brand/heroes/api/desktop-light.svg",
+    "usage": "Héros revisité Atelier de confiance, sans texte ni logo",
+    "theme": "light",
+    "format": "svg",
+    "width": 2560,
+    "height": 1080
+  },
+  {
+    "source": "Hero-Assets-Revisite/api/dhc-hero-api-square.svg",
+    "destination": "brand/heroes/api/mobile-dark.svg",
+    "usage": "Héros revisité Atelier de confiance, sans texte ni logo",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Hero-Assets-Revisite/api/dhc-hero-api-square-clair.svg",
+    "destination": "brand/heroes/api/mobile-light.svg",
+    "usage": "Héros revisité Atelier de confiance, sans texte ni logo",
+    "theme": "light",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Hero-Assets-Revisite/security/dhc-hero-security-wide.svg",
+    "destination": "brand/heroes/security/desktop-dark.svg",
+    "usage": "Héros revisité Atelier de confiance, sans texte ni logo",
+    "theme": "dark",
+    "format": "svg",
+    "width": 2560,
+    "height": 1080
+  },
+  {
+    "source": "Hero-Assets-Revisite/security/dhc-hero-security-wide-clair.svg",
+    "destination": "brand/heroes/security/desktop-light.svg",
+    "usage": "Héros revisité Atelier de confiance, sans texte ni logo",
+    "theme": "light",
+    "format": "svg",
+    "width": 2560,
+    "height": 1080
+  },
+  {
+    "source": "Hero-Assets-Revisite/security/dhc-hero-security-square.svg",
+    "destination": "brand/heroes/security/mobile-dark.svg",
+    "usage": "Héros revisité Atelier de confiance, sans texte ni logo",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Hero-Assets-Revisite/security/dhc-hero-security-square-clair.svg",
+    "destination": "brand/heroes/security/mobile-light.svg",
+    "usage": "Héros revisité Atelier de confiance, sans texte ni logo",
+    "theme": "light",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Hero-Assets-Revisite/confidential-computing/dhc-hero-confidential-computing-wide.svg",
+    "destination": "brand/heroes/confidential-computing/desktop-dark.svg",
+    "usage": "Héros revisité Atelier de confiance, sans texte ni logo",
+    "theme": "dark",
+    "format": "svg",
+    "width": 2560,
+    "height": 1080
+  },
+  {
+    "source": "Hero-Assets-Revisite/confidential-computing/dhc-hero-confidential-computing-wide-clair.svg",
+    "destination": "brand/heroes/confidential-computing/desktop-light.svg",
+    "usage": "Héros revisité Atelier de confiance, sans texte ni logo",
+    "theme": "light",
+    "format": "svg",
+    "width": 2560,
+    "height": 1080
+  },
+  {
+    "source": "Hero-Assets-Revisite/confidential-computing/dhc-hero-confidential-computing-square.svg",
+    "destination": "brand/heroes/confidential-computing/mobile-dark.svg",
+    "usage": "Héros revisité Atelier de confiance, sans texte ni logo",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Hero-Assets-Revisite/confidential-computing/dhc-hero-confidential-computing-square-clair.svg",
+    "destination": "brand/heroes/confidential-computing/mobile-light.svg",
+    "usage": "Héros revisité Atelier de confiance, sans texte ni logo",
+    "theme": "light",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Hero-Assets-Revisite/transformation/dhc-hero-transformation-wide.svg",
+    "destination": "brand/heroes/transformation/desktop-dark.svg",
+    "usage": "Héros revisité Atelier de confiance, sans texte ni logo",
+    "theme": "dark",
+    "format": "svg",
+    "width": 2560,
+    "height": 1080
+  },
+  {
+    "source": "Hero-Assets-Revisite/transformation/dhc-hero-transformation-wide-clair.svg",
+    "destination": "brand/heroes/transformation/desktop-light.svg",
+    "usage": "Héros revisité Atelier de confiance, sans texte ni logo",
+    "theme": "light",
+    "format": "svg",
+    "width": 2560,
+    "height": 1080
+  },
+  {
+    "source": "Hero-Assets-Revisite/transformation/dhc-hero-transformation-square.svg",
+    "destination": "brand/heroes/transformation/mobile-dark.svg",
+    "usage": "Héros revisité Atelier de confiance, sans texte ni logo",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Hero-Assets-Revisite/transformation/dhc-hero-transformation-square-clair.svg",
+    "destination": "brand/heroes/transformation/mobile-light.svg",
+    "usage": "Héros revisité Atelier de confiance, sans texte ni logo",
+    "theme": "light",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/poles/conseiller/dhc-conseiller-landscape.svg",
+    "destination": "brand/pages/poles/conseiller/desktop-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/poles/conseiller/dhc-conseiller-landscape-clair.svg",
+    "destination": "brand/pages/poles/conseiller/desktop-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/poles/conseiller/dhc-conseiller-square.svg",
+    "destination": "brand/pages/poles/conseiller/mobile-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/poles/conseiller/dhc-conseiller-square-clair.svg",
+    "destination": "brand/pages/poles/conseiller/mobile-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/poles/construire/dhc-construire-landscape.svg",
+    "destination": "brand/pages/poles/construire/desktop-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/poles/construire/dhc-construire-landscape-clair.svg",
+    "destination": "brand/pages/poles/construire/desktop-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/poles/construire/dhc-construire-square.svg",
+    "destination": "brand/pages/poles/construire/mobile-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/poles/construire/dhc-construire-square-clair.svg",
+    "destination": "brand/pages/poles/construire/mobile-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/poles/former/dhc-former-landscape.svg",
+    "destination": "brand/pages/poles/former/desktop-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/poles/former/dhc-former-landscape-clair.svg",
+    "destination": "brand/pages/poles/former/desktop-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/poles/former/dhc-former-square.svg",
+    "destination": "brand/pages/poles/former/mobile-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/poles/former/dhc-former-square-clair.svg",
+    "destination": "brand/pages/poles/former/mobile-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/poles/investir/dhc-investir-landscape.svg",
+    "destination": "brand/pages/poles/investir/desktop-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/poles/investir/dhc-investir-landscape-clair.svg",
+    "destination": "brand/pages/poles/investir/desktop-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/poles/investir/dhc-investir-square.svg",
+    "destination": "brand/pages/poles/investir/mobile-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/poles/investir/dhc-investir-square-clair.svg",
+    "destination": "brand/pages/poles/investir/mobile-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/poles/operer/dhc-operer-landscape.svg",
+    "destination": "brand/pages/poles/operer/desktop-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/poles/operer/dhc-operer-landscape-clair.svg",
+    "destination": "brand/pages/poles/operer/desktop-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/poles/operer/dhc-operer-square.svg",
+    "destination": "brand/pages/poles/operer/mobile-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/poles/operer/dhc-operer-square-clair.svg",
+    "destination": "brand/pages/poles/operer/mobile-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/communication/dhc-communication-landscape.svg",
+    "destination": "brand/pages/secteurs/communication/desktop-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/communication/dhc-communication-landscape-clair.svg",
+    "destination": "brand/pages/secteurs/communication/desktop-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/communication/dhc-communication-square.svg",
+    "destination": "brand/pages/secteurs/communication/mobile-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/communication/dhc-communication-square-clair.svg",
+    "destination": "brand/pages/secteurs/communication/mobile-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/droit/dhc-droit-landscape.svg",
+    "destination": "brand/pages/secteurs/droit/desktop-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/droit/dhc-droit-landscape-clair.svg",
+    "destination": "brand/pages/secteurs/droit/desktop-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/droit/dhc-droit-square.svg",
+    "destination": "brand/pages/secteurs/droit/mobile-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/droit/dhc-droit-square-clair.svg",
+    "destination": "brand/pages/secteurs/droit/mobile-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/education/dhc-education-landscape.svg",
+    "destination": "brand/pages/secteurs/education/desktop-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/education/dhc-education-landscape-clair.svg",
+    "destination": "brand/pages/secteurs/education/desktop-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/education/dhc-education-square.svg",
+    "destination": "brand/pages/secteurs/education/mobile-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/education/dhc-education-square-clair.svg",
+    "destination": "brand/pages/secteurs/education/mobile-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/finance/dhc-finance-landscape.svg",
+    "destination": "brand/pages/secteurs/finance/desktop-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/finance/dhc-finance-landscape-clair.svg",
+    "destination": "brand/pages/secteurs/finance/desktop-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/finance/dhc-finance-square.svg",
+    "destination": "brand/pages/secteurs/finance/mobile-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/finance/dhc-finance-square-clair.svg",
+    "destination": "brand/pages/secteurs/finance/mobile-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/industrie/dhc-industrie-landscape.svg",
+    "destination": "brand/pages/secteurs/industrie/desktop-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/industrie/dhc-industrie-landscape-clair.svg",
+    "destination": "brand/pages/secteurs/industrie/desktop-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/industrie/dhc-industrie-square.svg",
+    "destination": "brand/pages/secteurs/industrie/mobile-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/industrie/dhc-industrie-square-clair.svg",
+    "destination": "brand/pages/secteurs/industrie/mobile-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/pme/dhc-pme-landscape.svg",
+    "destination": "brand/pages/secteurs/pme/desktop-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/pme/dhc-pme-landscape-clair.svg",
+    "destination": "brand/pages/secteurs/pme/desktop-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/pme/dhc-pme-square.svg",
+    "destination": "brand/pages/secteurs/pme/mobile-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/pme/dhc-pme-square-clair.svg",
+    "destination": "brand/pages/secteurs/pme/mobile-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/public/dhc-public-landscape.svg",
+    "destination": "brand/pages/secteurs/public/desktop-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/public/dhc-public-landscape-clair.svg",
+    "destination": "brand/pages/secteurs/public/desktop-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/public/dhc-public-square.svg",
+    "destination": "brand/pages/secteurs/public/mobile-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/public/dhc-public-square-clair.svg",
+    "destination": "brand/pages/secteurs/public/mobile-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/sante/dhc-sante-landscape.svg",
+    "destination": "brand/pages/secteurs/sante/desktop-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/sante/dhc-sante-landscape-clair.svg",
+    "destination": "brand/pages/secteurs/sante/desktop-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/sante/dhc-sante-square.svg",
+    "destination": "brand/pages/secteurs/sante/mobile-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/secteurs/sante/dhc-sante-square-clair.svg",
+    "destination": "brand/pages/secteurs/sante/mobile-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/pages/academy/dhc-academy-landscape.svg",
+    "destination": "brand/pages/pages-marque/academy/desktop-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/pages/academy/dhc-academy-landscape-clair.svg",
+    "destination": "brand/pages/pages-marque/academy/desktop-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/pages/academy/dhc-academy-square.svg",
+    "destination": "brand/pages/pages-marque/academy/mobile-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/pages/academy/dhc-academy-square-clair.svg",
+    "destination": "brand/pages/pages-marque/academy/mobile-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/pages/a-propos/dhc-a-propos-landscape.svg",
+    "destination": "brand/pages/pages-marque/a-propos/desktop-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/pages/a-propos/dhc-a-propos-landscape-clair.svg",
+    "destination": "brand/pages/pages-marque/a-propos/desktop-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/pages/a-propos/dhc-a-propos-square.svg",
+    "destination": "brand/pages/pages-marque/a-propos/mobile-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/pages/a-propos/dhc-a-propos-square-clair.svg",
+    "destination": "brand/pages/pages-marque/a-propos/mobile-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/pages/produits/dhc-produits-landscape.svg",
+    "destination": "brand/pages/pages-marque/produits/desktop-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/pages/produits/dhc-produits-landscape-clair.svg",
+    "destination": "brand/pages/pages-marque/produits/desktop-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "Visuels-Pages-Revisite/pages/produits/dhc-produits-square.svg",
+    "destination": "brand/pages/pages-marque/produits/mobile-dark.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "Visuels-Pages-Revisite/pages/produits/dhc-produits-square-clair.svg",
+    "destination": "brand/pages/pages-marque/produits/mobile-light.svg",
+    "usage": "Visuel de page revisité Atelier de confiance",
+    "theme": "light",
+    "format": "svg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "source": "07-Formes/dhc-forme-liaison-violet.svg",
+    "destination": "brand/forms/liaison.svg",
+    "usage": "Forme propriétaire, jamais utilisée comme logo",
+    "theme": "violet",
+    "format": "svg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "source": "07-Formes/dhc-forme-portique-violet.svg",
+    "destination": "brand/forms/portique.svg",
+    "usage": "Forme propriétaire, jamais utilisée comme logo",
+    "theme": "violet",
+    "format": "svg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "source": "07-Formes/dhc-forme-arc-ouvert-violet.svg",
+    "destination": "brand/forms/arc-ouvert.svg",
+    "usage": "Forme propriétaire, jamais utilisée comme logo",
+    "theme": "violet",
+    "format": "svg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "source": "07-Formes/dhc-forme-strate-violet.svg",
+    "destination": "brand/forms/strate.svg",
+    "usage": "Forme propriétaire, jamais utilisée comme logo",
+    "theme": "violet",
+    "format": "svg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "source": "08-Patterns/dhc-tuile-liaisons-violet.svg",
+    "destination": "brand/patterns/liaisons.svg",
+    "usage": "Motif en tuile entière",
+    "theme": "violet",
+    "format": "svg",
+    "width": 288,
+    "height": 384
+  },
+  {
+    "source": "08-Patterns/dhc-tuile-portiques-violet.svg",
+    "destination": "brand/patterns/portiques.svg",
+    "usage": "Motif en tuile entière",
+    "theme": "violet",
+    "format": "svg",
+    "width": 288,
+    "height": 288
+  },
+  {
+    "source": "08-Patterns/dhc-tuile-data-lattice-violet.svg",
+    "destination": "brand/patterns/data-lattice.svg",
+    "usage": "Motif en tuile entière",
+    "theme": "violet",
+    "format": "svg",
+    "width": 256,
+    "height": 256
+  },
+  {
+    "source": "08-Patterns/dhc-tuile-dhc-monogramme-violet.svg",
+    "destination": "brand/patterns/dhc-monogramme.svg",
+    "usage": "Motif en tuile entière",
+    "theme": "violet",
+    "format": "svg",
+    "width": 400,
+    "height": 180
+  },
+  {
+    "source": "09-Textures-Overlays/dhc-overlay-grid-sur-clair.svg",
+    "destination": "brand/overlays/grid-on-light.svg",
+    "usage": "Texture ou overlay",
+    "theme": "light",
+    "format": "svg",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "09-Textures-Overlays/dhc-overlay-grid-sur-sombre.svg",
+    "destination": "brand/overlays/grid-on-dark.svg",
+    "usage": "Texture ou overlay",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "09-Textures-Overlays/dhc-overlay-lignes-digitales-sur-clair.svg",
+    "destination": "brand/overlays/lignes-digitales-on-light.svg",
+    "usage": "Texture ou overlay",
+    "theme": "light",
+    "format": "svg",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "09-Textures-Overlays/dhc-overlay-lignes-digitales-sur-sombre.svg",
+    "destination": "brand/overlays/lignes-digitales-on-dark.svg",
+    "usage": "Texture ou overlay",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "09-Textures-Overlays/dhc-overlay-reseau-sur-clair.svg",
+    "destination": "brand/overlays/reseau-on-light.svg",
+    "usage": "Texture ou overlay",
+    "theme": "light",
+    "format": "svg",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "09-Textures-Overlays/dhc-overlay-reseau-sur-sombre.svg",
+    "destination": "brand/overlays/reseau-on-dark.svg",
+    "usage": "Texture ou overlay",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "09-Textures-Overlays/dhc-overlay-verre-sur-clair.svg",
+    "destination": "brand/overlays/verre-on-light.svg",
+    "usage": "Texture ou overlay",
+    "theme": "light",
+    "format": "svg",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "09-Textures-Overlays/dhc-overlay-verre-sur-sombre.svg",
+    "destination": "brand/overlays/verre-on-dark.svg",
+    "usage": "Texture ou overlay",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "09-Textures-Overlays/dhc-overlay-mesh-sur-sombre.svg",
+    "destination": "brand/overlays/mesh-on-dark.svg",
+    "usage": "Texture ou overlay",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "09-Textures-Overlays/dhc-overlay-halo-sur-sombre.svg",
+    "destination": "brand/overlays/halo-on-dark.svg",
+    "usage": "Texture ou overlay",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "09-Textures-Overlays/dhc-overlay-glow-produit-sur-sombre.svg",
+    "destination": "brand/overlays/glow-produit-on-dark.svg",
+    "usage": "Texture ou overlay",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "09-Textures-Overlays/Tuiles/dhc-grain-256-noir.png",
+    "destination": "brand/overlays/grain-on-light.png",
+    "usage": "Tuile de grain 256, à ne pas agrandir, sur fond clair",
+    "theme": "light",
+    "format": "png",
+    "width": 256,
+    "height": 256
+  },
+  {
+    "source": "09-Textures-Overlays/Tuiles/dhc-grain-256-blanc.png",
+    "destination": "brand/overlays/grain-on-dark.png",
+    "usage": "Tuile de grain 256, à ne pas agrandir, sur fond sombre",
+    "theme": "dark",
+    "format": "png",
+    "width": 256,
+    "height": 256
+  },
+  {
+    "source": "13-Cartes-Diagrammes/Carte/dhc-europe-afrique-arc-clair.svg",
+    "destination": "brand/maps/map-europe-afrique-light.svg",
+    "usage": "Carte Europe–Afrique avec arc",
+    "theme": "light",
+    "format": "svg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "source": "13-Cartes-Diagrammes/Carte/dhc-europe-afrique-arc-sombre.svg",
+    "destination": "brand/maps/map-europe-afrique-dark.svg",
+    "usage": "Carte Europe–Afrique avec arc",
+    "theme": "dark",
+    "format": "svg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "source": "13-Cartes-Diagrammes/Apprentissage/dhc-boucle-apprentissage-clair.svg",
+    "destination": "brand/diagrams/learning-loop-light.svg",
+    "usage": "Diagramme annoté de la boucle d'apprentissage",
+    "theme": "light",
+    "format": "svg",
+    "width": 1400,
+    "height": 900
+  },
+  {
+    "source": "13-Cartes-Diagrammes/Apprentissage/dhc-boucle-apprentissage-sombre.svg",
+    "destination": "brand/diagrams/learning-loop-dark.svg",
+    "usage": "Diagramme annoté de la boucle d'apprentissage",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1400,
+    "height": 900
+  },
+  {
+    "source": "13-Cartes-Diagrammes/Souverainete/dhc-demarche-souverainete-clair.svg",
+    "destination": "brand/diagrams/sovereignty-process-light.svg",
+    "usage": "Diagramme annoté de la démarche de souveraineté",
+    "theme": "light",
+    "format": "svg",
+    "width": 1800,
+    "height": 600
+  },
+  {
+    "source": "13-Cartes-Diagrammes/Souverainete/dhc-demarche-souverainete-sombre.svg",
+    "destination": "brand/diagrams/sovereignty-process-dark.svg",
+    "usage": "Diagramme annoté de la démarche de souveraineté",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1800,
+    "height": 600
+  },
+  {
+    "source": "04-Integration/dhc.tokens.json",
+    "destination": "brand/tokens.json",
+    "usage": "Jetons de marque",
+    "theme": "brand",
+    "format": "json",
+    "width": null,
+    "height": null
+  },
+  {
+    "source": "04-Integration/dhc-gradients.css",
+    "destination": "brand/gradients.css",
+    "usage": "Dégradés de marque",
+    "theme": "brand",
+    "format": "css",
+    "width": null,
+    "height": null
+  },
+  {
+    "source": "14-Web-Additions/01-Traces/dhc-boucle-apprentissage-trace.svg",
+    "destination": "brand/traces/learning-loop.svg",
+    "usage": "Tracé superposable de la boucle, à animer dans le DOM",
+    "theme": "accent",
+    "format": "svg",
+    "width": 1400,
+    "height": 900
+  },
+  {
+    "source": "14-Web-Additions/01-Traces/dhc-demarche-souverainete-trace.svg",
+    "destination": "brand/traces/sovereignty-links.svg",
+    "usage": "Quatre liaisons courtes superposables aux cartes de souveraineté",
+    "theme": "accent",
+    "format": "svg",
+    "width": 1800,
+    "height": 600
+  },
+  {
+    "source": "14-Web-Additions/01-Traces/dhc-souverainete-parcours-continu.svg",
+    "destination": "brand/traces/sovereignty-path.svg",
+    "usage": "Parcours continu alternatif, non superposable aux cartes",
+    "theme": "accent",
+    "format": "svg",
+    "width": 1800,
+    "height": 600
+  },
+  {
+    "source": "14-Web-Additions/01-Traces/dhc-bruxelles-yaounde-arc-seul.svg",
+    "destination": "brand/traces/brussels-yaounde-arc.svg",
+    "usage": "Arc Bruxelles–Yaoundé, même cadrage que la carte",
+    "theme": "accent",
+    "format": "svg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "source": "14-Web-Additions/01-Traces/dhc-monogramme-contours-exacts.svg",
+    "destination": "brand/traces/symbol-contours.svg",
+    "usage": "Contours exacts du symbole en trait, pas un logo de remplacement",
+    "theme": "accent",
+    "format": "svg",
+    "width": 641.05,
+    "height": 288.15
+  },
+  {
+    "source": "14-Web-Additions/01-Traces/dhc-monogramme-trace-central.svg",
+    "destination": "brand/traces/symbol-preload.svg",
+    "usage": "Squelette simplifié pour préchargement, à terminer par le logo officiel",
+    "theme": "accent",
+    "format": "svg",
+    "width": 641.05,
+    "height": 288.15
+  },
+  {
+    "source": "16-Propositions-Homepage/01-Atelier-Humain/clair/dhc-atelier-humain-accueil-1920.webp",
+    "destination": "brand/heroes/homepage/large-light-960.webp",
+    "usage": "Accueil Atelier Humain, cadre 1920×1080 recopié dans le nom de srcset existant",
+    "theme": "light",
+    "format": "webp",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "16-Propositions-Homepage/01-Atelier-Humain/clair/dhc-atelier-humain-accueil-1920.webp",
+    "destination": "brand/heroes/homepage/large-light-1920.webp",
+    "usage": "Accueil Atelier Humain, cadre 1920×1080 recopié dans le nom de srcset existant",
+    "theme": "light",
+    "format": "webp",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "16-Propositions-Homepage/01-Atelier-Humain/clair/dhc-atelier-humain-accueil-1920.webp",
+    "destination": "brand/heroes/homepage/large-light-3840.webp",
+    "usage": "Accueil Atelier Humain, cadre 1920×1080 recopié dans le nom de srcset existant",
+    "theme": "light",
+    "format": "webp",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "16-Propositions-Homepage/01-Atelier-Humain/sombre/dhc-atelier-humain-accueil-1920.webp",
+    "destination": "brand/heroes/homepage/large-dark-960.webp",
+    "usage": "Accueil Atelier Humain, cadre 1920×1080 recopié dans le nom de srcset existant",
+    "theme": "dark",
+    "format": "webp",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "16-Propositions-Homepage/01-Atelier-Humain/sombre/dhc-atelier-humain-accueil-1920.webp",
+    "destination": "brand/heroes/homepage/large-dark-1920.webp",
+    "usage": "Accueil Atelier Humain, cadre 1920×1080 recopié dans le nom de srcset existant",
+    "theme": "dark",
+    "format": "webp",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "16-Propositions-Homepage/01-Atelier-Humain/sombre/dhc-atelier-humain-accueil-1920.webp",
+    "destination": "brand/heroes/homepage/large-dark-3840.webp",
+    "usage": "Accueil Atelier Humain, cadre 1920×1080 recopié dans le nom de srcset existant",
+    "theme": "dark",
+    "format": "webp",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "16-Propositions-Homepage/01-Atelier-Humain/clair/dhc-atelier-humain-macro-1920.webp",
+    "destination": "brand/heroes/homepage/macro-light-960.webp",
+    "usage": "Macro Atelier Humain, cadre 1920×1080 recopié dans le nom de srcset existant",
+    "theme": "light",
+    "format": "webp",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "16-Propositions-Homepage/01-Atelier-Humain/clair/dhc-atelier-humain-macro-1920.webp",
+    "destination": "brand/heroes/homepage/macro-light-1920.webp",
+    "usage": "Macro Atelier Humain, cadre 1920×1080 recopié dans le nom de srcset existant",
+    "theme": "light",
+    "format": "webp",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "16-Propositions-Homepage/01-Atelier-Humain/clair/dhc-atelier-humain-macro-1920.webp",
+    "destination": "brand/heroes/homepage/macro-light-3840.webp",
+    "usage": "Macro Atelier Humain, cadre 1920×1080 recopié dans le nom de srcset existant",
+    "theme": "light",
+    "format": "webp",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "16-Propositions-Homepage/01-Atelier-Humain/sombre/dhc-atelier-humain-macro-1920.webp",
+    "destination": "brand/heroes/homepage/macro-dark-960.webp",
+    "usage": "Macro Atelier Humain, cadre 1920×1080 recopié dans le nom de srcset existant",
+    "theme": "dark",
+    "format": "webp",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "16-Propositions-Homepage/01-Atelier-Humain/sombre/dhc-atelier-humain-macro-1920.webp",
+    "destination": "brand/heroes/homepage/macro-dark-1920.webp",
+    "usage": "Macro Atelier Humain, cadre 1920×1080 recopié dans le nom de srcset existant",
+    "theme": "dark",
+    "format": "webp",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "16-Propositions-Homepage/01-Atelier-Humain/sombre/dhc-atelier-humain-macro-1920.webp",
+    "destination": "brand/heroes/homepage/macro-dark-3840.webp",
+    "usage": "Macro Atelier Humain, cadre 1920×1080 recopié dans le nom de srcset existant",
+    "theme": "dark",
+    "format": "webp",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "14-Web-Additions/03-Methode/dhc-methode-checklist-clair.svg",
+    "destination": "brand/method/checklist-light.svg",
+    "usage": "Interface illustrative de checklist, données fictives",
+    "theme": "light",
+    "format": "svg",
+    "width": 960,
+    "height": 720
+  },
+  {
+    "source": "14-Web-Additions/03-Methode/dhc-methode-checklist-sombre.svg",
+    "destination": "brand/method/checklist-dark.svg",
+    "usage": "Interface illustrative de checklist, données fictives",
+    "theme": "dark",
+    "format": "svg",
+    "width": 960,
+    "height": 720
+  },
+  {
+    "source": "14-Web-Additions/03-Methode/dhc-methode-prototype-clair.svg",
+    "destination": "brand/method/prototype-light.svg",
+    "usage": "Interface illustrative de prototype, données fictives",
+    "theme": "light",
+    "format": "svg",
+    "width": 960,
+    "height": 720
+  },
+  {
+    "source": "14-Web-Additions/03-Methode/dhc-methode-prototype-sombre.svg",
+    "destination": "brand/method/prototype-dark.svg",
+    "usage": "Interface illustrative de prototype, données fictives",
+    "theme": "dark",
+    "format": "svg",
+    "width": 960,
+    "height": 720
+  },
+  {
+    "source": "14-Web-Additions/03-Methode/dhc-methode-courbe-clair.svg",
+    "destination": "brand/method/curve-light.svg",
+    "usage": "Courbe illustrative, aucune performance réelle",
+    "theme": "light",
+    "format": "svg",
+    "width": 960,
+    "height": 720
+  },
+  {
+    "source": "14-Web-Additions/03-Methode/dhc-methode-courbe-sombre.svg",
+    "destination": "brand/method/curve-dark.svg",
+    "usage": "Courbe illustrative, aucune performance réelle",
+    "theme": "dark",
+    "format": "svg",
+    "width": 960,
+    "height": 720
+  },
+  {
+    "source": "14-Web-Additions/03-Methode/dhc-methode-runbook-clair.svg",
+    "destination": "brand/method/runbook-light.svg",
+    "usage": "Interface illustrative de runbook, données fictives",
+    "theme": "light",
+    "format": "svg",
+    "width": 960,
+    "height": 720
+  },
+  {
+    "source": "14-Web-Additions/03-Methode/dhc-methode-runbook-sombre.svg",
+    "destination": "brand/method/runbook-dark.svg",
+    "usage": "Interface illustrative de runbook, données fictives",
+    "theme": "dark",
+    "format": "svg",
+    "width": 960,
+    "height": 720
+  },
+  {
+    "source": "14-Web-Additions/04-Academy/dhc-academy-intelligence-artificielle-clair.svg",
+    "destination": "brand/academy/intelligence-artificielle-light.svg",
+    "usage": "Visuel de domaine Academy",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 1000
+  },
+  {
+    "source": "14-Web-Additions/04-Academy/dhc-academy-intelligence-artificielle-sombre.svg",
+    "destination": "brand/academy/intelligence-artificielle-dark.svg",
+    "usage": "Visuel de domaine Academy",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 1000
+  },
+  {
+    "source": "14-Web-Additions/04-Academy/dhc-academy-data-analytics-clair.svg",
+    "destination": "brand/academy/data-analytics-light.svg",
+    "usage": "Visuel de domaine Academy",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 1000
+  },
+  {
+    "source": "14-Web-Additions/04-Academy/dhc-academy-data-analytics-sombre.svg",
+    "destination": "brand/academy/data-analytics-dark.svg",
+    "usage": "Visuel de domaine Academy",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 1000
+  },
+  {
+    "source": "14-Web-Additions/04-Academy/dhc-academy-cloud-devops-clair.svg",
+    "destination": "brand/academy/cloud-devops-light.svg",
+    "usage": "Visuel de domaine Academy",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 1000
+  },
+  {
+    "source": "14-Web-Additions/04-Academy/dhc-academy-cloud-devops-sombre.svg",
+    "destination": "brand/academy/cloud-devops-dark.svg",
+    "usage": "Visuel de domaine Academy",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 1000
+  },
+  {
+    "source": "14-Web-Additions/04-Academy/dhc-academy-automation-no-code-clair.svg",
+    "destination": "brand/academy/automation-no-code-light.svg",
+    "usage": "Visuel de domaine Academy",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 1000
+  },
+  {
+    "source": "14-Web-Additions/04-Academy/dhc-academy-automation-no-code-sombre.svg",
+    "destination": "brand/academy/automation-no-code-dark.svg",
+    "usage": "Visuel de domaine Academy",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 1000
+  },
+  {
+    "source": "14-Web-Additions/04-Academy/dhc-academy-cyber-conformite-clair.svg",
+    "destination": "brand/academy/cyber-conformite-light.svg",
+    "usage": "Visuel de domaine Academy",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 1000
+  },
+  {
+    "source": "14-Web-Additions/04-Academy/dhc-academy-cyber-conformite-sombre.svg",
+    "destination": "brand/academy/cyber-conformite-dark.svg",
+    "usage": "Visuel de domaine Academy",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 1000
+  },
+  {
+    "source": "14-Web-Additions/04-Academy/dhc-academy-experience-transformation-clair.svg",
+    "destination": "brand/academy/experience-transformation-light.svg",
+    "usage": "Visuel de domaine Academy",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 1000
+  },
+  {
+    "source": "14-Web-Additions/04-Academy/dhc-academy-experience-transformation-sombre.svg",
+    "destination": "brand/academy/experience-transformation-dark.svg",
+    "usage": "Visuel de domaine Academy",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 1000
+  },
+  {
+    "source": "14-Web-Additions/06-Articles/dhc-article-lancement-nouveau-site-clair.svg",
+    "destination": "brand/articles/lancement-nouveau-site-light.svg",
+    "usage": "Couverture d'article sans titre intégré",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "14-Web-Additions/06-Articles/dhc-article-lancement-nouveau-site-sombre.svg",
+    "destination": "brand/articles/lancement-nouveau-site-dark.svg",
+    "usage": "Couverture d'article sans titre intégré",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "14-Web-Additions/06-Articles/dhc-article-ia-generative-pme-clair.svg",
+    "destination": "brand/articles/ia-generative-pme-light.svg",
+    "usage": "Couverture d'article sans titre intégré",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "14-Web-Additions/06-Articles/dhc-article-ia-generative-pme-sombre.svg",
+    "destination": "brand/articles/ia-generative-pme-dark.svg",
+    "usage": "Couverture d'article sans titre intégré",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "14-Web-Additions/06-Articles/dhc-article-cybersecurite-5-gestes-clair.svg",
+    "destination": "brand/articles/cybersecurite-5-gestes-light.svg",
+    "usage": "Couverture d'article sans titre intégré",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "14-Web-Additions/06-Articles/dhc-article-cybersecurite-5-gestes-sombre.svg",
+    "destination": "brand/articles/cybersecurite-5-gestes-dark.svg",
+    "usage": "Couverture d'article sans titre intégré",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "14-Web-Additions/06-Articles/dhc-article-jurisis-nouveautes-clair.svg",
+    "destination": "brand/articles/jurisis-nouveautes-light.svg",
+    "usage": "Couverture d'article sans titre intégré",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "14-Web-Additions/06-Articles/dhc-article-jurisis-nouveautes-sombre.svg",
+    "destination": "brand/articles/jurisis-nouveautes-dark.svg",
+    "usage": "Couverture d'article sans titre intégré",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "14-Web-Additions/06-Articles/dhc-article-souverainete-numerique-clair.svg",
+    "destination": "brand/articles/souverainete-numerique-light.svg",
+    "usage": "Couverture générique sans titre intégré",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "14-Web-Additions/06-Articles/dhc-article-souverainete-numerique-sombre.svg",
+    "destination": "brand/articles/souverainete-numerique-dark.svg",
+    "usage": "Couverture générique sans titre intégré",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "14-Web-Additions/06-Articles/dhc-article-formation-adoption-clair.svg",
+    "destination": "brand/articles/formation-adoption-light.svg",
+    "usage": "Couverture générique sans titre intégré",
+    "theme": "light",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "14-Web-Additions/06-Articles/dhc-article-formation-adoption-sombre.svg",
+    "destination": "brand/articles/formation-adoption-dark.svg",
+    "usage": "Couverture générique sans titre intégré",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "source": "14-Web-Additions/05-Photos-Illustratives/dhc-bureau-bruxelles-illustration-1536.webp",
+    "destination": "brand/photos/office-brussels-1536.webp",
+    "usage": "Illustration générée, bureau fictif de Bruxelles, 3:2",
+    "theme": "photo",
+    "format": "webp",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "source": "14-Web-Additions/05-Photos-Illustratives/dhc-bureau-bruxelles-illustration-960.webp",
+    "destination": "brand/photos/office-brussels-960.webp",
+    "usage": "Illustration générée, bureau fictif de Bruxelles, 3:2",
+    "theme": "photo",
+    "format": "webp",
+    "width": 960,
+    "height": 640
+  },
+  {
+    "source": "14-Web-Additions/05-Photos-Illustratives/dhc-bureau-bruxelles-illustration-640.webp",
+    "destination": "brand/photos/office-brussels-640.webp",
+    "usage": "Illustration générée, bureau fictif de Bruxelles, 3:2",
+    "theme": "photo",
+    "format": "webp",
+    "width": 640,
+    "height": 427
+  },
+  {
+    "source": "14-Web-Additions/05-Photos-Illustratives/dhc-bureau-yaounde-illustration-1536.webp",
+    "destination": "brand/photos/office-yaounde-1536.webp",
+    "usage": "Illustration générée, bureau fictif de Yaoundé, 3:2",
+    "theme": "photo",
+    "format": "webp",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "source": "14-Web-Additions/05-Photos-Illustratives/dhc-bureau-yaounde-illustration-960.webp",
+    "destination": "brand/photos/office-yaounde-960.webp",
+    "usage": "Illustration générée, bureau fictif de Yaoundé, 3:2",
+    "theme": "photo",
+    "format": "webp",
+    "width": 960,
+    "height": 640
+  },
+  {
+    "source": "14-Web-Additions/05-Photos-Illustratives/dhc-bureau-yaounde-illustration-640.webp",
+    "destination": "brand/photos/office-yaounde-640.webp",
+    "usage": "Illustration générée, bureau fictif de Yaoundé, 3:2",
+    "theme": "photo",
+    "format": "webp",
+    "width": 640,
+    "height": 427
+  },
+  {
+    "source": "14-Web-Additions/05-Photos-Illustratives/dhc-academy-bruxelles-illustration-1536.webp",
+    "destination": "brand/photos/academy-brussels-1536.webp",
+    "usage": "Illustration générée, atelier Academy fictif à Bruxelles, 3:2",
+    "theme": "photo",
+    "format": "webp",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "source": "14-Web-Additions/05-Photos-Illustratives/dhc-academy-bruxelles-illustration-960.webp",
+    "destination": "brand/photos/academy-brussels-960.webp",
+    "usage": "Illustration générée, atelier Academy fictif à Bruxelles, 3:2",
+    "theme": "photo",
+    "format": "webp",
+    "width": 960,
+    "height": 640
+  },
+  {
+    "source": "14-Web-Additions/05-Photos-Illustratives/dhc-academy-bruxelles-illustration-640.webp",
+    "destination": "brand/photos/academy-brussels-640.webp",
+    "usage": "Illustration générée, atelier Academy fictif à Bruxelles, 3:2",
+    "theme": "photo",
+    "format": "webp",
+    "width": 640,
+    "height": 427
+  },
+  {
+    "source": "14-Web-Additions/05-Photos-Illustratives/dhc-academy-yaounde-illustration-1536.webp",
+    "destination": "brand/photos/academy-yaounde-1536.webp",
+    "usage": "Illustration générée, atelier Academy fictif à Yaoundé, 3:2",
+    "theme": "photo",
+    "format": "webp",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "source": "14-Web-Additions/05-Photos-Illustratives/dhc-academy-yaounde-illustration-960.webp",
+    "destination": "brand/photos/academy-yaounde-960.webp",
+    "usage": "Illustration générée, atelier Academy fictif à Yaoundé, 3:2",
+    "theme": "photo",
+    "format": "webp",
+    "width": 960,
+    "height": 640
+  },
+  {
+    "source": "14-Web-Additions/05-Photos-Illustratives/dhc-academy-yaounde-illustration-640.webp",
+    "destination": "brand/photos/academy-yaounde-640.webp",
+    "usage": "Illustration générée, atelier Academy fictif à Yaoundé, 3:2",
+    "theme": "photo",
+    "format": "webp",
+    "width": 640,
+    "height": 427
+  },
+  {
+    "source": "DHC-Logos-Produits-1024/15-Logos-Produits/SVG/clair/dhc-logo-produit-formia-clair-1024.svg",
+    "destination": "brand/logos/products/formia-light.svg",
+    "usage": "Signature FormIA sur fond clair, canevas normalisé",
+    "theme": "light",
+    "format": "svg",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "source": "DHC-Logos-Produits-1024/15-Logos-Produits/SVG/sombre/dhc-logo-produit-formia-sombre-1024.svg",
+    "destination": "brand/logos/products/formia-dark.svg",
+    "usage": "Signature FormIA sur fond sombre, canevas normalisé",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "source": "DHC-Logos-Produits-1024/15-Logos-Produits/SVG/clair/dhc-logo-produit-jurisis-clair-1024.svg",
+    "destination": "brand/logos/products/jurisis-light.svg",
+    "usage": "Signature Jurisis sur fond clair, canevas normalisé",
+    "theme": "light",
+    "format": "svg",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "source": "DHC-Logos-Produits-1024/15-Logos-Produits/SVG/sombre/dhc-logo-produit-jurisis-sombre-1024.svg",
+    "destination": "brand/logos/products/jurisis-dark.svg",
+    "usage": "Signature Jurisis sur fond sombre, canevas normalisé",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "source": "DHC-Logos-Produits-1024/15-Logos-Produits/SVG/clair/dhc-logo-produit-indibot-clair-1024.svg",
+    "destination": "brand/logos/products/indibot-light.svg",
+    "usage": "Signature Indibot sur fond clair, canevas normalisé",
+    "theme": "light",
+    "format": "svg",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "source": "DHC-Logos-Produits-1024/15-Logos-Produits/SVG/sombre/dhc-logo-produit-indibot-sombre-1024.svg",
+    "destination": "brand/logos/products/indibot-dark.svg",
+    "usage": "Signature Indibot sur fond sombre, canevas normalisé",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "source": "DHC-Logos-Produits-1024/15-Logos-Produits/SVG/clair/dhc-logo-produit-ia4africa-clair-1024.svg",
+    "destination": "brand/logos/products/ia4africa-light.svg",
+    "usage": "Signature ia4africa sur fond clair, canevas normalisé",
+    "theme": "light",
+    "format": "svg",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "source": "DHC-Logos-Produits-1024/15-Logos-Produits/SVG/sombre/dhc-logo-produit-ia4africa-sombre-1024.svg",
+    "destination": "brand/logos/products/ia4africa-dark.svg",
+    "usage": "Signature ia4africa sur fond sombre, canevas normalisé",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "source": "DHC-Logos-Produits-1024/15-Logos-Produits/SVG/clair/dhc-logo-produit-figmani-clair-1024.svg",
+    "destination": "brand/logos/products/figmani-light.svg",
+    "usage": "Signature Figmani sur fond clair, canevas normalisé",
+    "theme": "light",
+    "format": "svg",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "source": "DHC-Logos-Produits-1024/15-Logos-Produits/SVG/sombre/dhc-logo-produit-figmani-sombre-1024.svg",
+    "destination": "brand/logos/products/figmani-dark.svg",
+    "usage": "Signature Figmani sur fond sombre, canevas normalisé",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "source": "DHC-Logos-Produits-1024/15-Logos-Produits/SVG/clair/dhc-logo-produit-uxdesign-clair-1024.svg",
+    "destination": "brand/logos/products/uxdesign-light.svg",
+    "usage": "Signature UXDesign sur fond clair, canevas normalisé",
+    "theme": "light",
+    "format": "svg",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "source": "DHC-Logos-Produits-1024/15-Logos-Produits/SVG/sombre/dhc-logo-produit-uxdesign-sombre-1024.svg",
+    "destination": "brand/logos/products/uxdesign-dark.svg",
+    "usage": "Signature UXDesign sur fond sombre, canevas normalisé",
+    "theme": "dark",
+    "format": "svg",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "source": "16-Propositions-Homepage/02-Architecture-Confiance/clair/dhc-homepage-architecture-confiance-1254.webp",
+    "destination": "brand/heroes/homepage/architecture-confiance/light-1254.webp",
+    "usage": "Proposition d'accueil non branchée",
+    "theme": "light",
+    "format": "webp",
+    "width": 1254,
+    "height": 1254
+  },
+  {
+    "source": "16-Propositions-Homepage/02-Architecture-Confiance/clair/dhc-homepage-architecture-confiance-960.webp",
+    "destination": "brand/heroes/homepage/architecture-confiance/light-960.webp",
+    "usage": "Proposition d'accueil non branchée",
+    "theme": "light",
+    "format": "webp",
+    "width": 960,
+    "height": 960
+  },
+  {
+    "source": "16-Propositions-Homepage/02-Architecture-Confiance/clair/dhc-homepage-architecture-confiance-640.webp",
+    "destination": "brand/heroes/homepage/architecture-confiance/light-640.webp",
+    "usage": "Proposition d'accueil non branchée",
+    "theme": "light",
+    "format": "webp",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "source": "16-Propositions-Homepage/02-Architecture-Confiance/clair/fond-accueil.png",
+    "destination": "brand/heroes/homepage/architecture-confiance/accueil-light.png",
+    "usage": "Fond d'accueil de la proposition, non branché",
+    "theme": "light",
+    "format": "png",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "16-Propositions-Homepage/02-Architecture-Confiance/clair/fond-macro.png",
+    "destination": "brand/heroes/homepage/architecture-confiance/macro-light.png",
+    "usage": "Fond macro de la proposition, non branché",
+    "theme": "light",
+    "format": "png",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "16-Propositions-Homepage/02-Architecture-Confiance/sombre/dhc-homepage-architecture-confiance-1254.webp",
+    "destination": "brand/heroes/homepage/architecture-confiance/dark-1254.webp",
+    "usage": "Proposition d'accueil non branchée",
+    "theme": "dark",
+    "format": "webp",
+    "width": 1254,
+    "height": 1254
+  },
+  {
+    "source": "16-Propositions-Homepage/02-Architecture-Confiance/sombre/dhc-homepage-architecture-confiance-960.webp",
+    "destination": "brand/heroes/homepage/architecture-confiance/dark-960.webp",
+    "usage": "Proposition d'accueil non branchée",
+    "theme": "dark",
+    "format": "webp",
+    "width": 960,
+    "height": 960
+  },
+  {
+    "source": "16-Propositions-Homepage/02-Architecture-Confiance/sombre/dhc-homepage-architecture-confiance-640.webp",
+    "destination": "brand/heroes/homepage/architecture-confiance/dark-640.webp",
+    "usage": "Proposition d'accueil non branchée",
+    "theme": "dark",
+    "format": "webp",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "source": "16-Propositions-Homepage/02-Architecture-Confiance/sombre/fond-accueil.png",
+    "destination": "brand/heroes/homepage/architecture-confiance/accueil-dark.png",
+    "usage": "Fond d'accueil de la proposition, non branché",
+    "theme": "dark",
+    "format": "png",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "16-Propositions-Homepage/02-Architecture-Confiance/sombre/fond-macro.png",
+    "destination": "brand/heroes/homepage/architecture-confiance/macro-dark.png",
+    "usage": "Fond macro de la proposition, non branché",
+    "theme": "dark",
+    "format": "png",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "16-Propositions-Homepage/03-Matiere-Connectee/clair/dhc-homepage-matiere-connectee-1254.webp",
+    "destination": "brand/heroes/homepage/matiere-connectee/light-1254.webp",
+    "usage": "Proposition d'accueil non branchée",
+    "theme": "light",
+    "format": "webp",
+    "width": 1254,
+    "height": 1254
+  },
+  {
+    "source": "16-Propositions-Homepage/03-Matiere-Connectee/clair/dhc-homepage-matiere-connectee-960.webp",
+    "destination": "brand/heroes/homepage/matiere-connectee/light-960.webp",
+    "usage": "Proposition d'accueil non branchée",
+    "theme": "light",
+    "format": "webp",
+    "width": 960,
+    "height": 960
+  },
+  {
+    "source": "16-Propositions-Homepage/03-Matiere-Connectee/clair/dhc-homepage-matiere-connectee-640.webp",
+    "destination": "brand/heroes/homepage/matiere-connectee/light-640.webp",
+    "usage": "Proposition d'accueil non branchée",
+    "theme": "light",
+    "format": "webp",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "source": "16-Propositions-Homepage/03-Matiere-Connectee/clair/fond-accueil.png",
+    "destination": "brand/heroes/homepage/matiere-connectee/accueil-light.png",
+    "usage": "Fond d'accueil de la proposition, non branché",
+    "theme": "light",
+    "format": "png",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "16-Propositions-Homepage/03-Matiere-Connectee/clair/fond-macro.png",
+    "destination": "brand/heroes/homepage/matiere-connectee/macro-light.png",
+    "usage": "Fond macro de la proposition, non branché",
+    "theme": "light",
+    "format": "png",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "16-Propositions-Homepage/03-Matiere-Connectee/sombre/dhc-homepage-matiere-connectee-1254.webp",
+    "destination": "brand/heroes/homepage/matiere-connectee/dark-1254.webp",
+    "usage": "Proposition d'accueil non branchée",
+    "theme": "dark",
+    "format": "webp",
+    "width": 1254,
+    "height": 1254
+  },
+  {
+    "source": "16-Propositions-Homepage/03-Matiere-Connectee/sombre/dhc-homepage-matiere-connectee-960.webp",
+    "destination": "brand/heroes/homepage/matiere-connectee/dark-960.webp",
+    "usage": "Proposition d'accueil non branchée",
+    "theme": "dark",
+    "format": "webp",
+    "width": 960,
+    "height": 960
+  },
+  {
+    "source": "16-Propositions-Homepage/03-Matiere-Connectee/sombre/dhc-homepage-matiere-connectee-640.webp",
+    "destination": "brand/heroes/homepage/matiere-connectee/dark-640.webp",
+    "usage": "Proposition d'accueil non branchée",
+    "theme": "dark",
+    "format": "webp",
+    "width": 640,
+    "height": 640
+  },
+  {
+    "source": "16-Propositions-Homepage/03-Matiere-Connectee/sombre/fond-accueil.png",
+    "destination": "brand/heroes/homepage/matiere-connectee/accueil-dark.png",
+    "usage": "Fond d'accueil de la proposition, non branché",
+    "theme": "dark",
+    "format": "png",
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "source": "16-Propositions-Homepage/03-Matiere-Connectee/sombre/fond-macro.png",
+    "destination": "brand/heroes/homepage/matiere-connectee/macro-dark.png",
+    "usage": "Fond macro de la proposition, non branché",
+    "theme": "dark",
+    "format": "png",
+    "width": 1920,
+    "height": 1080
+  }
+]
