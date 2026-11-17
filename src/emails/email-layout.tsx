@@ -65,7 +65,7 @@ export function EmailLayout({
           <Img
             src={logoUrl}
             width={160}
-            height={49}
+            height={30}
             alt="Digital House Company"
           />
           <Section

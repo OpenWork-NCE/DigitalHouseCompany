@@ -58,9 +58,9 @@ function record<K extends string, V>(
   >;
 }
 
-const LOGO_W = 933.0164;
-const SYMBOL_W = 641.05;
-const LOGO_H = 288.15;
+const LOGO_W = 1389.93;
+const SYMBOL_W = 853.773;
+const LOGO_H = 261;
 
 export const logos = {
   horizontal: {
@@ -387,7 +387,7 @@ export const workCovers = {
 // Raster of logos/logo-horizontal-light.svg for email clients, which do not
 // render SVG. Same geometry and colours (public/README.md).
 export const emailAssets = {
-  logo: image("/brand/email/logo-horizontal-light-480.png", 480, 148),
+  logo: image("/brand/email/logo-horizontal-light-480.png", 480, 90),
 } as const;
 
 export const brandData = {

@@ -5,8 +5,9 @@
     "usage": "Logo couleur horizontal sur fond clair",
     "theme": "light",
     "format": "svg",
-    "width": 933.0164,
-    "height": 288.15
+    "width": 1389.93,
+    "height": 261.0,
+    "version": "2026-11-14"
   },
   {
     "source": "01-Logos/SVG/dhc-horizontal-couleur-sombre.svg",
@@ -14,8 +15,9 @@
     "usage": "Logo couleur horizontal sur fond sombre",
     "theme": "dark",
     "format": "svg",
-    "width": 933.0164,
-    "height": 288.15
+    "width": 1389.93,
+    "height": 261.0,
+    "version": "2026-11-14"
   },
   {
     "source": "01-Logos/SVG/dhc-horizontal-blanc.svg",
@@ -23,8 +25,9 @@
     "usage": "Logo horizontal monochrome blanc sur fond sombre",
     "theme": "white",
     "format": "svg",
-    "width": 933.0164,
-    "height": 288.15
+    "width": 1389.93,
+    "height": 261.0,
+    "version": "2026-11-14"
   },
   {
     "source": "01-Logos/SVG/dhc-horizontal-noir.svg",
@@ -32,8 +35,9 @@
     "usage": "Logo horizontal monochrome noir sur fond clair",
     "theme": "black",
     "format": "svg",
-    "width": 933.0164,
-    "height": 288.15
+    "width": 1389.93,
+    "height": 261.0,
+    "version": "2026-11-14"
   },
   {
     "source": "01-Logos/SVG/dhc-symbole-couleur-clair.svg",
@@ -41,8 +45,9 @@
     "usage": "Symbole couleur sur fond clair",
     "theme": "light",
     "format": "svg",
-    "width": 641.05,
-    "height": 288.15
+    "width": 853.773,
+    "height": 261.0,
+    "version": "2026-11-14"
   },
   {
     "source": "01-Logos/SVG/dhc-symbole-couleur-sombre.svg",
@@ -50,8 +55,9 @@
     "usage": "Symbole couleur sur fond sombre",
     "theme": "dark",
     "format": "svg",
-    "width": 641.05,
-    "height": 288.15
+    "width": 853.773,
+    "height": 261.0,
+    "version": "2026-11-14"
   },
   {
     "source": "01-Logos/SVG/dhc-symbole-blanc.svg",
@@ -59,8 +65,9 @@
     "usage": "Symbole monochrome blanc sur fond sombre",
     "theme": "white",
     "format": "svg",
-    "width": 641.05,
-    "height": 288.15
+    "width": 853.773,
+    "height": 261.0,
+    "version": "2026-11-14"
   },
   {
     "source": "01-Logos/SVG/dhc-symbole-noir.svg",
@@ -68,8 +75,9 @@
     "usage": "Symbole monochrome noir sur fond clair",
     "theme": "black",
     "format": "svg",
-    "width": 641.05,
-    "height": 288.15
+    "width": 853.773,
+    "height": 261.0,
+    "version": "2026-11-14"
   },
   {
     "source": "02-Digital/Favicon/favicon.svg",
@@ -77,8 +85,9 @@
     "usage": "Favicon DHC complet",
     "theme": "light",
     "format": "svg",
-    "width": 64,
-    "height": 64
+    "width": 128.0,
+    "height": 128.0,
+    "version": "2026-11-14"
   },
   {
     "source": "02-Digital/Favicon/favicon.ico",
@@ -87,7 +96,8 @@
     "theme": "light",
     "format": "ico",
     "width": 16,
-    "height": 16
+    "height": 16,
+    "version": "2026-11-14"
   },
   {
     "source": "02-Digital/Favicon/favicon-16.png",
@@ -96,7 +106,8 @@
     "theme": "light",
     "format": "png",
     "width": 16,
-    "height": 16
+    "height": 16,
+    "version": "2026-11-14"
   },
   {
     "source": "02-Digital/Favicon/favicon-24.png",
@@ -105,7 +116,8 @@
     "theme": "light",
     "format": "png",
     "width": 24,
-    "height": 24
+    "height": 24,
+    "version": "2026-11-14"
   },
   {
     "source": "02-Digital/Favicon/favicon-32.png",
@@ -114,7 +126,8 @@
     "theme": "light",
     "format": "png",
     "width": 32,
-    "height": 32
+    "height": 32,
+    "version": "2026-11-14"
   },
   {
     "source": "02-Digital/Favicon/favicon-48.png",
@@ -123,7 +136,8 @@
     "theme": "light",
     "format": "png",
     "width": 48,
-    "height": 48
+    "height": 48,
+    "version": "2026-11-14"
   },
   {
     "source": "02-Digital/Favicon/favicon-64.png",
@@ -132,7 +146,8 @@
     "theme": "light",
     "format": "png",
     "width": 64,
-    "height": 64
+    "height": 64,
+    "version": "2026-11-14"
   },
   {
     "source": "02-Digital/Favicon/favicon-128.png",
@@ -141,7 +156,8 @@
     "theme": "light",
     "format": "png",
     "width": 128,
-    "height": 128
+    "height": 128,
+    "version": "2026-11-14"
   },
   {
     "source": "02-Digital/Application/apple-touch-icon.png",
@@ -150,7 +166,8 @@
     "theme": "light",
     "format": "png",
     "width": 180,
-    "height": 180
+    "height": 180,
+    "version": "2026-11-14"
   },
   {
     "source": "02-Digital/Application/dhc-application-clair-192.png",
@@ -159,7 +176,8 @@
     "theme": "light",
     "format": "png",
     "width": 192,
-    "height": 192
+    "height": 192,
+    "version": "2026-11-14"
   },
   {
     "source": "02-Digital/Application/dhc-application-clair-512.png",
@@ -168,7 +186,8 @@
     "theme": "light",
     "format": "png",
     "width": 512,
-    "height": 512
+    "height": 512,
+    "version": "2026-11-14"
   },
   {
     "source": "02-Digital/Application/dhc-application-sombre-192.png",
@@ -177,7 +196,8 @@
     "theme": "dark",
     "format": "png",
     "width": 192,
-    "height": 192
+    "height": 192,
+    "version": "2026-11-14"
   },
   {
     "source": "02-Digital/Application/dhc-application-sombre-512.png",
@@ -186,7 +206,8 @@
     "theme": "dark",
     "format": "png",
     "width": 512,
-    "height": 512
+    "height": 512,
+    "version": "2026-11-14"
   },
   {
     "source": "05-Typographies/Bricolage-Grotesque/BricolageGrotesque[opsz,wdth,wght].ttf",
@@ -1409,8 +1430,9 @@
     "usage": "Motif en tuile entière",
     "theme": "violet",
     "format": "svg",
-    "width": 400,
-    "height": 180
+    "width": 400.0,
+    "height": 180.0,
+    "version": "2026-11-14"
   },
   {
     "source": "09-Textures-Overlays/dhc-overlay-grid-sur-clair.svg",
@@ -1590,7 +1612,8 @@
     "theme": "brand",
     "format": "json",
     "width": null,
-    "height": null
+    "height": null,
+    "version": "2026-11-14"
   },
   {
     "source": "04-Integration/dhc-gradients.css",
@@ -1643,17 +1666,19 @@
     "usage": "Contours exacts du symbole en trait, pas un logo de remplacement",
     "theme": "accent",
     "format": "svg",
-    "width": 641.05,
-    "height": 288.15
+    "width": 853.773,
+    "height": 261.0,
+    "version": "2026-11-14"
   },
   {
-    "source": "14-Web-Additions/01-Traces/dhc-monogramme-trace-central.svg",
+    "source": "14-Web-Additions/01-Traces/dhc-monogramme-preloader-accent.svg",
     "destination": "brand/traces/symbol-preload.svg",
     "usage": "Squelette simplifié pour préchargement, à terminer par le logo officiel",
     "theme": "accent",
     "format": "svg",
-    "width": 641.05,
-    "height": 288.15
+    "width": 853.773,
+    "height": 261.0,
+    "version": "2026-11-14"
   },
   {
     "source": "16-Propositions-Homepage/01-Atelier-Humain/clair/dhc-atelier-humain-accueil-1920.webp",

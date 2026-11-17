@@ -94,8 +94,8 @@ Les traits seuls, fond transparent, `fill="none"`, `data-draw="true"`. Les insé
 - `sovereignty-links.svg` : 4 liaisons courtes entre les cartes, 1800×600
 - `sovereignty-path.svg` : ligne continue alternative, 1800×600. Ne pas la superposer aux cartes.
 - `brussels-yaounde-arc.svg` : arc seul, même cadrage 800×800 que la carte
-- `symbol-contours.svg` : 3 contours exacts du symbole, trait violet. Ne remplace pas le logo.
-- `symbol-preload.svg` : 4 traits simplifiés pour un préchargement. Terminer sur le logo officiel.
+- `symbol-contours.svg` : 5 contours exacts du symbole, trait violet. Ne remplace pas le logo.
+- `symbol-preload.svg` : 5 contours exacts du symbole pour un préchargement. Terminer sur le logo officiel.
 
 ## Méthode, Academy, articles, illustrations
 
@@ -109,3 +109,9 @@ Interfaces et couvertures en SVG, en clair et en sombre. Ce ne sont pas des capt
 ## Réalisations : `work/{slug}`
 
 L’image d’origine (`original.{ext}`) et ses copies WebP à 960, 1600 et à la largeur d’origine, jamais au-delà (`{width}.webp`).
+
+## Mise à jour du logo — 14 novembre 2026
+
+Les signatures, icônes, motif DHC, contours et préchargement proviennent du bundle `DHC-Brand-2026-11-14`. Les noms de destination restent identiques. Les nouveaux canevas sont 1389,93 × 261 (horizontal) et 853,773 × 261 (symbole). Le PNG email est régénéré à 480 × 90. Les autres compositions sans signature DHC restent en place.
+
+Rapport exhaustif : `docs/brand-update-2026-11-14/` à la racine du projet.
